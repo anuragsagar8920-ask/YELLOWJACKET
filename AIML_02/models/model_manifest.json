@@ -1,0 +1,31 @@
+{
+  "models": [
+    {
+      "name": "spatial_kmeans_pipeline",
+      "file": "models/spatial_kmeans_pipeline.joblib",
+      "format": "joblib (compressed level 3)",
+      "size_kb": 1.28,
+      "avg_inference_latency_ms": 2.975,
+      "input_features": [
+        "latitude",
+        "longitude",
+        "avg_temp",
+        "std_temp",
+        "avg_veg",
+        "std_veg"
+      ],
+      "output": "cluster_id (0, 1, or 2)"
+    },
+    {
+      "name": "vegetation_poly_model",
+      "file": "models/vegetation_poly_model.joblib",
+      "format": "joblib (compressed level 3)",
+      "size_kb": 0.77,
+      "avg_inference_latency_ms": 1.195,
+      "input_features": [
+        "ocean_temperature"
+      ],
+      "output": "predicted vegetation_index (NDVI scale)"
+    }
+  ]
+}
