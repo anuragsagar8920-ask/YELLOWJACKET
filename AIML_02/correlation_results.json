@@ -1,0 +1,38 @@
+{
+  "target_pair": "ocean_temperature vs vegetation_index",
+  "linear_vs_rank_correlation": {
+    "pearson_r": 0.8721,
+    "spearman_rho": 0.8855
+  },
+  "mutual_information_scores": {
+    "ocean_temperature": 1.0489,
+    "latitude": 0.0292,
+    "longitude": 0.0,
+    "month": 0.4032
+  },
+  "models": {
+    "polynomial_regression_deg2": {
+      "features_used": [
+        "ocean_temperature"
+      ],
+      "r2_score": 0.9086,
+      "rmse": 0.05
+    },
+    "random_forest_regressor": {
+      "features_used": [
+        "ocean_temperature",
+        "latitude",
+        "longitude",
+        "month"
+      ],
+      "r2_score": 0.9074,
+      "rmse": 0.0504,
+      "feature_importance": {
+        "ocean_temperature": 0.985,
+        "latitude": 0.0052,
+        "longitude": 0.0054,
+        "month": 0.0044
+      }
+    }
+  }
+}
