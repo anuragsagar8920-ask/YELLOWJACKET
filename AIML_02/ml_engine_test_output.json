@@ -1088,362 +1088,422 @@
     {
       "date": "2025-01-01",
       "predicted_value": 24.8616,
-      "lower_bound": 24.762,
-      "upper_bound": 24.9583
+      "lower_bound": 24.7675,
+      "upper_bound": 24.9616,
+      "model_used": "prophet"
     },
     {
       "date": "2025-02-01",
       "predicted_value": 25.5909,
-      "lower_bound": 25.4869,
-      "upper_bound": 25.6955
+      "lower_bound": 25.492,
+      "upper_bound": 25.6926,
+      "model_used": "prophet"
     },
     {
       "date": "2025-03-01",
       "predicted_value": 25.853,
-      "lower_bound": 25.7509,
-      "upper_bound": 25.9476
+      "lower_bound": 25.755,
+      "upper_bound": 25.9592,
+      "model_used": "prophet"
     },
     {
       "date": "2025-04-01",
       "predicted_value": 25.509,
-      "lower_bound": 25.4082,
-      "upper_bound": 25.6133
+      "lower_bound": 25.4045,
+      "upper_bound": 25.6208,
+      "model_used": "prophet"
     },
     {
       "date": "2025-05-01",
       "predicted_value": 24.8344,
-      "lower_bound": 24.7344,
-      "upper_bound": 24.9328
+      "lower_bound": 24.7354,
+      "upper_bound": 24.9385,
+      "model_used": "prophet"
     },
     {
       "date": "2025-06-01",
       "predicted_value": 23.8391,
-      "lower_bound": 23.7438,
-      "upper_bound": 23.9432
+      "lower_bound": 23.7468,
+      "upper_bound": 23.9416,
+      "model_used": "prophet"
     },
     {
       "date": "2025-07-01",
       "predicted_value": 22.8399,
-      "lower_bound": 22.7406,
-      "upper_bound": 22.9481
+      "lower_bound": 22.7341,
+      "upper_bound": 22.9433,
+      "model_used": "prophet"
     },
     {
       "date": "2025-08-01",
       "predicted_value": 22.0933,
-      "lower_bound": 21.9935,
-      "upper_bound": 22.191
+      "lower_bound": 21.9829,
+      "upper_bound": 22.1959,
+      "model_used": "prophet"
     },
     {
       "date": "2025-09-01",
       "predicted_value": 21.8602,
-      "lower_bound": 21.7605,
-      "upper_bound": 21.9654
+      "lower_bound": 21.7545,
+      "upper_bound": 21.963,
+      "model_used": "prophet"
     },
     {
       "date": "2025-10-01",
       "predicted_value": 22.1179,
-      "lower_bound": 22.0152,
-      "upper_bound": 22.2179
+      "lower_bound": 22.0081,
+      "upper_bound": 22.2219,
+      "model_used": "prophet"
     },
     {
       "date": "2025-11-01",
       "predicted_value": 22.8239,
-      "lower_bound": 22.7159,
-      "upper_bound": 22.9259
+      "lower_bound": 22.7304,
+      "upper_bound": 22.9283,
+      "model_used": "prophet"
     },
     {
       "date": "2025-12-01",
       "predicted_value": 23.8835,
-      "lower_bound": 23.7847,
-      "upper_bound": 23.984
+      "lower_bound": 23.7799,
+      "upper_bound": 23.9915,
+      "model_used": "prophet"
     },
     {
       "date": "2026-01-01",
       "predicted_value": 24.849,
-      "lower_bound": 24.7417,
-      "upper_bound": 24.9538
+      "lower_bound": 24.7526,
+      "upper_bound": 24.9551,
+      "model_used": "prophet"
     },
     {
       "date": "2026-02-01",
       "predicted_value": 25.5767,
-      "lower_bound": 25.475,
-      "upper_bound": 25.6818
+      "lower_bound": 25.4768,
+      "upper_bound": 25.6774,
+      "model_used": "prophet"
     },
     {
       "date": "2026-03-01",
       "predicted_value": 25.8472,
-      "lower_bound": 25.7487,
-      "upper_bound": 25.9495
+      "lower_bound": 25.7454,
+      "upper_bound": 25.9485,
+      "model_used": "prophet"
     },
     {
       "date": "2026-04-01",
       "predicted_value": 25.5039,
-      "lower_bound": 25.3986,
-      "upper_bound": 25.6056
+      "lower_bound": 25.3985,
+      "upper_bound": 25.6081,
+      "model_used": "prophet"
     },
     {
       "date": "2026-05-01",
       "predicted_value": 24.8353,
-      "lower_bound": 24.7325,
-      "upper_bound": 24.9353
+      "lower_bound": 24.7308,
+      "upper_bound": 24.943,
+      "model_used": "prophet"
     },
     {
       "date": "2026-06-01",
       "predicted_value": 23.8381,
-      "lower_bound": 23.7486,
-      "upper_bound": 23.9406
+      "lower_bound": 23.7378,
+      "upper_bound": 23.9356,
+      "model_used": "prophet"
     },
     {
       "date": "2026-07-01",
       "predicted_value": 22.8415,
-      "lower_bound": 22.7369,
-      "upper_bound": 22.9392
+      "lower_bound": 22.7427,
+      "upper_bound": 22.948,
+      "model_used": "prophet"
     },
     {
       "date": "2026-08-01",
       "predicted_value": 22.0877,
-      "lower_bound": 21.986,
-      "upper_bound": 22.185
+      "lower_bound": 21.9928,
+      "upper_bound": 22.1944,
+      "model_used": "prophet"
     },
     {
       "date": "2026-09-01",
       "predicted_value": 21.8539,
-      "lower_bound": 21.751,
-      "upper_bound": 21.9499
+      "lower_bound": 21.7506,
+      "upper_bound": 21.9545,
+      "model_used": "prophet"
     },
     {
       "date": "2026-10-01",
       "predicted_value": 22.1045,
-      "lower_bound": 22.0016,
-      "upper_bound": 22.2029
+      "lower_bound": 21.9968,
+      "upper_bound": 22.2083,
+      "model_used": "prophet"
     },
     {
       "date": "2026-11-01",
       "predicted_value": 22.8102,
-      "lower_bound": 22.7092,
-      "upper_bound": 22.9191
+      "lower_bound": 22.7082,
+      "upper_bound": 22.9047,
+      "model_used": "prophet"
     },
     {
       "date": "2026-12-01",
       "predicted_value": 23.8649,
-      "lower_bound": 23.7638,
-      "upper_bound": 23.9674
+      "lower_bound": 23.7627,
+      "upper_bound": 23.9649,
+      "model_used": "prophet"
     },
     {
       "date": "2027-01-01",
       "predicted_value": 24.8364,
-      "lower_bound": 24.7272,
-      "upper_bound": 24.9376
+      "lower_bound": 24.7294,
+      "upper_bound": 24.9382,
+      "model_used": "prophet"
     },
     {
       "date": "2027-02-01",
       "predicted_value": 25.5625,
-      "lower_bound": 25.461,
-      "upper_bound": 25.666
+      "lower_bound": 25.4573,
+      "upper_bound": 25.6652,
+      "model_used": "prophet"
     },
     {
       "date": "2027-03-01",
       "predicted_value": 25.8414,
-      "lower_bound": 25.739,
-      "upper_bound": 25.9396
+      "lower_bound": 25.7434,
+      "upper_bound": 25.9448,
+      "model_used": "prophet"
     },
     {
       "date": "2027-04-01",
       "predicted_value": 25.4987,
-      "lower_bound": 25.3966,
-      "upper_bound": 25.603
+      "lower_bound": 25.3914,
+      "upper_bound": 25.6056,
+      "model_used": "prophet"
     },
     {
       "date": "2027-05-01",
       "predicted_value": 24.8362,
-      "lower_bound": 24.7343,
-      "upper_bound": 24.9395
+      "lower_bound": 24.7351,
+      "upper_bound": 24.9363,
+      "model_used": "prophet"
     },
     {
       "date": "2027-06-01",
       "predicted_value": 23.8372,
-      "lower_bound": 23.7385,
-      "upper_bound": 23.9367
+      "lower_bound": 23.7345,
+      "upper_bound": 23.939,
+      "model_used": "prophet"
     },
     {
       "date": "2027-07-01",
       "predicted_value": 22.8432,
-      "lower_bound": 22.7442,
-      "upper_bound": 22.9446
+      "lower_bound": 22.7399,
+      "upper_bound": 22.9456,
+      "model_used": "prophet"
     },
     {
       "date": "2027-08-01",
       "predicted_value": 22.0822,
-      "lower_bound": 21.9821,
-      "upper_bound": 22.1897
+      "lower_bound": 21.9823,
+      "upper_bound": 22.1846,
+      "model_used": "prophet"
     },
     {
       "date": "2027-09-01",
       "predicted_value": 21.8477,
-      "lower_bound": 21.742,
-      "upper_bound": 21.9585
+      "lower_bound": 21.7471,
+      "upper_bound": 21.9554,
+      "model_used": "prophet"
     },
     {
       "date": "2027-10-01",
       "predicted_value": 22.091,
-      "lower_bound": 21.9894,
-      "upper_bound": 22.1972
+      "lower_bound": 21.9863,
+      "upper_bound": 22.1909,
+      "model_used": "prophet"
     },
     {
       "date": "2027-11-01",
       "predicted_value": 22.7966,
-      "lower_bound": 22.6955,
-      "upper_bound": 22.905
+      "lower_bound": 22.6967,
+      "upper_bound": 22.9043,
+      "model_used": "prophet"
     },
     {
       "date": "2027-12-01",
       "predicted_value": 23.8462,
-      "lower_bound": 23.7421,
-      "upper_bound": 23.9551
+      "lower_bound": 23.741,
+      "upper_bound": 23.9628,
+      "model_used": "prophet"
     },
     {
       "date": "2028-01-01",
       "predicted_value": 24.8238,
-      "lower_bound": 24.7342,
-      "upper_bound": 24.9286
+      "lower_bound": 24.7198,
+      "upper_bound": 24.9238,
+      "model_used": "prophet"
     },
     {
       "date": "2028-02-01",
       "predicted_value": 25.5482,
-      "lower_bound": 25.4391,
-      "upper_bound": 25.653
+      "lower_bound": 25.4411,
+      "upper_bound": 25.6505,
+      "model_used": "prophet"
     },
     {
       "date": "2028-03-01",
       "predicted_value": 25.8275,
-      "lower_bound": 25.7223,
-      "upper_bound": 25.9291
+      "lower_bound": 25.7267,
+      "upper_bound": 25.9282,
+      "model_used": "prophet"
     },
     {
       "date": "2028-04-01",
       "predicted_value": 25.4828,
-      "lower_bound": 25.3749,
-      "upper_bound": 25.5826
+      "lower_bound": 25.3766,
+      "upper_bound": 25.5824,
+      "model_used": "prophet"
     },
     {
       "date": "2028-05-01",
       "predicted_value": 24.8023,
-      "lower_bound": 24.6997,
-      "upper_bound": 24.9044
+      "lower_bound": 24.696,
+      "upper_bound": 24.9015,
+      "model_used": "prophet"
     },
     {
       "date": "2028-06-01",
       "predicted_value": 23.8088,
-      "lower_bound": 23.7038,
-      "upper_bound": 23.9105
+      "lower_bound": 23.7023,
+      "upper_bound": 23.9149,
+      "model_used": "prophet"
     },
     {
       "date": "2028-07-01",
       "predicted_value": 22.8071,
-      "lower_bound": 22.7055,
-      "upper_bound": 22.9112
+      "lower_bound": 22.7047,
+      "upper_bound": 22.9011,
+      "model_used": "prophet"
     },
     {
       "date": "2028-08-01",
       "predicted_value": 22.0677,
-      "lower_bound": 21.9574,
-      "upper_bound": 22.1581
+      "lower_bound": 21.9673,
+      "upper_bound": 22.1644,
+      "model_used": "prophet"
     },
     {
       "date": "2028-09-01",
       "predicted_value": 21.8353,
-      "lower_bound": 21.7321,
-      "upper_bound": 21.9462
+      "lower_bound": 21.7245,
+      "upper_bound": 21.938,
+      "model_used": "prophet"
     },
     {
       "date": "2028-10-01",
       "predicted_value": 22.1002,
-      "lower_bound": 21.9893,
-      "upper_bound": 22.204
+      "lower_bound": 21.9889,
+      "upper_bound": 22.2002,
+      "model_used": "prophet"
     },
     {
       "date": "2028-11-01",
       "predicted_value": 22.8064,
-      "lower_bound": 22.7018,
-      "upper_bound": 22.9113
+      "lower_bound": 22.6954,
+      "upper_bound": 22.9084,
+      "model_used": "prophet"
     },
     {
       "date": "2028-12-01",
       "predicted_value": 23.8709,
-      "lower_bound": 23.7631,
-      "upper_bound": 23.9759
+      "lower_bound": 23.7702,
+      "upper_bound": 23.9712,
+      "model_used": "prophet"
     },
     {
       "date": "2029-01-01",
       "predicted_value": 24.8304,
-      "lower_bound": 24.7145,
-      "upper_bound": 24.9242
+      "lower_bound": 24.7283,
+      "upper_bound": 24.9329,
+      "model_used": "prophet"
     },
     {
       "date": "2029-02-01",
       "predicted_value": 25.5597,
-      "lower_bound": 25.4532,
-      "upper_bound": 25.6657
+      "lower_bound": 25.448,
+      "upper_bound": 25.661,
+      "model_used": "prophet"
     },
     {
       "date": "2029-03-01",
       "predicted_value": 25.8218,
-      "lower_bound": 25.7212,
-      "upper_bound": 25.9198
+      "lower_bound": 25.7132,
+      "upper_bound": 25.9296,
+      "model_used": "prophet"
     },
     {
       "date": "2029-04-01",
       "predicted_value": 25.4778,
-      "lower_bound": 25.3794,
-      "upper_bound": 25.5907
+      "lower_bound": 25.3675,
+      "upper_bound": 25.5798,
+      "model_used": "prophet"
     },
     {
       "date": "2029-05-01",
       "predicted_value": 24.8032,
-      "lower_bound": 24.6965,
-      "upper_bound": 24.9108
+      "lower_bound": 24.7038,
+      "upper_bound": 24.9157,
+      "model_used": "prophet"
     },
     {
       "date": "2029-06-01",
       "predicted_value": 23.8079,
-      "lower_bound": 23.7056,
-      "upper_bound": 23.911
+      "lower_bound": 23.6959,
+      "upper_bound": 23.915,
+      "model_used": "prophet"
     },
     {
       "date": "2029-07-01",
       "predicted_value": 22.8087,
-      "lower_bound": 22.6991,
-      "upper_bound": 22.9087
+      "lower_bound": 22.6949,
+      "upper_bound": 22.9123,
+      "model_used": "prophet"
     },
     {
       "date": "2029-08-01",
       "predicted_value": 22.0621,
-      "lower_bound": 21.9557,
-      "upper_bound": 22.1711
+      "lower_bound": 21.9572,
+      "upper_bound": 22.1615,
+      "model_used": "prophet"
     },
     {
       "date": "2029-09-01",
       "predicted_value": 21.829,
-      "lower_bound": 21.7277,
-      "upper_bound": 21.9271
+      "lower_bound": 21.7265,
+      "upper_bound": 21.9275,
+      "model_used": "prophet"
     },
     {
       "date": "2029-10-01",
       "predicted_value": 22.0867,
-      "lower_bound": 21.9862,
-      "upper_bound": 22.192
+      "lower_bound": 21.979,
+      "upper_bound": 22.1943,
+      "model_used": "prophet"
     },
     {
       "date": "2029-11-01",
       "predicted_value": 22.7927,
-      "lower_bound": 22.6843,
-      "upper_bound": 22.8996
+      "lower_bound": 22.6877,
+      "upper_bound": 22.896,
+      "model_used": "prophet"
     },
     {
       "date": "2029-12-01",
       "predicted_value": 23.8523,
-      "lower_bound": 23.7436,
-      "upper_bound": 23.9552
+      "lower_bound": 23.7453,
+      "upper_bound": 23.9498,
+      "model_used": "prophet"
     }
   ]
 }
