@@ -25,7 +25,7 @@ L.Icon.Default.mergeOptions({
   shadowUrl: markerShadow,
 });
 
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = (import.meta.env.VITE_API_URL || "http://127.0.0.1:8000").replace(/\/+$/, "");
 
 // Custom dot renderer: Anomaly points ko Red highlight karne ke liye
 const AnomalyDot = (props) => {
