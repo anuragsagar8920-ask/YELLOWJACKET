@@ -1,0 +1,1009 @@
+LOCATION,CLIMATE_TYPE,LAT,LON,DATE,YEAR,MONTH,TS,PRECTOTCORR,GWETTOP
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2004-01-01,2004,JAN,16.2,0.33,0.21
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2004-02-01,2004,FEB,20.47,0.0,0.15
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2004-03-01,2004,MAR,28.11,0.13,0.1
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2004-04-01,2004,APR,34.6,0.02,0.1
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2004-05-01,2004,MAY,37.74,0.01,0.08
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2004-06-01,2004,JUN,40.08,0.3,0.14
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2004-07-01,2004,JUL,38.75,0.23,0.12
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2004-08-01,2004,AUG,38.01,0.42,0.21
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2004-09-01,2004,SEP,35.87,0.41,0.14
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2004-10-01,2004,OCT,27.86,0.33,0.2
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2004-11-01,2004,NOV,23.17,0.0,0.1
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2004-12-01,2004,DEC,18.06,0.04,0.1
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2005-01-01,2005,JAN,15.19,0.02,0.13
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2005-02-01,2005,FEB,19.28,0.11,0.16
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2005-03-01,2005,MAR,27.53,0.05,0.13
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2005-04-01,2005,APR,31.91,0.79,0.09
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2005-05-01,2005,MAY,35.74,0.57,0.21
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2005-06-01,2005,JUN,39.46,0.6,0.17
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2005-07-01,2005,JUL,38.93,1.04,0.19
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2005-08-01,2005,AUG,36.68,0.15,0.19
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2005-09-01,2005,SEP,33.86,2.51,0.31
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2005-10-01,2005,OCT,28.49,0.0,0.19
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2005-11-01,2005,NOV,22.54,0.11,0.14
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2005-12-01,2005,DEC,15.26,0.0,0.14
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2006-01-01,2006,JAN,15.13,0.08,0.15
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2006-02-01,2006,FEB,23.7,0.0,0.12
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2006-03-01,2006,MAR,25.86,0.49,0.19
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2006-04-01,2006,APR,33.29,0.14,0.12
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2006-05-01,2006,MAY,38.77,0.0,0.09
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2006-06-01,2006,JUN,38.93,1.33,0.19
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2006-07-01,2006,JUL,38.63,0.35,0.2
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2006-08-01,2006,AUG,31.83,11.94,0.58
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2006-09-01,2006,SEP,30.62,0.45,0.54
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2006-10-01,2006,OCT,28.37,0.12,0.4
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2006-11-01,2006,NOV,22.51,0.01,0.3
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2006-12-01,2006,DEC,15.26,0.51,0.33
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2007-01-01,2007,JAN,15.35,0.0,0.2
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2007-02-01,2007,FEB,20.23,1.27,0.3
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2007-03-01,2007,MAR,25.1,0.46,0.27
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2007-04-01,2007,APR,34.44,0.17,0.14
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2007-05-01,2007,MAY,37.71,0.26,0.14
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2007-06-01,2007,JUN,39.67,0.46,0.15
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2007-07-01,2007,JUL,38.96,0.95,0.23
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2007-08-01,2007,AUG,36.12,2.56,0.3
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2007-09-01,2007,SEP,35.37,0.47,0.26
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2007-10-01,2007,OCT,28.51,0.0,0.12
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2007-11-01,2007,NOV,23.39,0.01,0.1
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2007-12-01,2007,DEC,15.87,0.09,0.14
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2008-01-01,2008,JAN,14.06,0.1,0.17
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2008-02-01,2008,FEB,17.37,0.04,0.14
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2008-03-01,2008,MAR,28.33,0.0,0.09
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2008-04-01,2008,APR,33.14,0.21,0.14
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2008-05-01,2008,MAY,37.54,0.16,0.12
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2008-06-01,2008,JUN,39.55,0.52,0.18
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2008-07-01,2008,JUL,38.09,0.97,0.22
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2008-08-01,2008,AUG,34.01,2.45,0.35
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2008-09-01,2008,SEP,34.69,0.15,0.18
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2008-10-01,2008,OCT,30.62,0.01,0.11
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2008-11-01,2008,NOV,22.48,0.0,0.1
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2008-12-01,2008,DEC,17.29,1.24,0.3
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2009-01-01,2009,JAN,15.82,0.22,0.3
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2009-02-01,2009,FEB,21.35,0.01,0.16
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2009-03-01,2009,MAR,27.74,0.21,0.14
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2009-04-01,2009,APR,32.61,0.05,0.13
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2009-05-01,2009,MAY,39.21,0.02,0.08
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2009-06-01,2009,JUN,38.57,0.78,0.16
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2009-07-01,2009,JUL,38.71,1.48,0.26
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2009-08-01,2009,AUG,37.48,0.52,0.17
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2009-09-01,2009,SEP,35.39,0.02,0.15
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2009-10-01,2009,OCT,29.98,0.0,0.09
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2009-11-01,2009,NOV,21.85,0.0,0.09
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2009-12-01,2009,DEC,17.43,0.0,0.09
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2010-01-01,2010,JAN,16.45,0.08,0.13
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2010-02-01,2010,FEB,20.16,0.03,0.12
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2010-03-01,2010,MAR,29.87,0.0,0.09
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2010-04-01,2010,APR,35.39,0.09,0.07
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2010-05-01,2010,MAY,39.33,0.01,0.1
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2010-06-01,2010,JUN,36.82,2.61,0.27
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2010-07-01,2010,JUL,37.93,2.28,0.28
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2010-08-01,2010,AUG,33.46,2.85,0.42
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2010-09-01,2010,SEP,31.72,2.6,0.41
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2010-10-01,2010,OCT,29.71,0.13,0.25
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2010-11-01,2010,NOV,21.95,0.46,0.27
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2010-12-01,2010,DEC,14.89,0.01,0.18
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2011-01-01,2011,JAN,14.77,0.0,0.15
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2011-02-01,2011,FEB,19.76,0.24,0.18
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2011-03-01,2011,MAR,27.12,0.02,0.13
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2011-04-01,2011,APR,32.04,0.03,0.09
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2011-05-01,2011,MAY,38.4,0.02,0.09
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2011-06-01,2011,JUN,40.31,0.02,0.09
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2011-07-01,2011,JUL,37.75,1.55,0.25
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2011-08-01,2011,AUG,35.37,3.99,0.34
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2011-09-01,2011,SEP,30.23,2.73,0.49
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2011-10-01,2011,OCT,27.8,0.0,0.32
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2011-11-01,2011,NOV,25.51,0.0,0.2
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2011-12-01,2011,DEC,16.18,0.0,0.15
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2012-01-01,2012,JAN,14.74,0.0,0.13
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2012-02-01,2012,FEB,17.04,0.0,0.11
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2012-03-01,2012,MAR,25.26,0.04,0.09
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2012-04-01,2012,APR,32.47,0.74,0.18
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2012-05-01,2012,MAY,36.99,0.05,0.11
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2012-06-01,2012,JUN,38.72,0.21,0.13
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2012-07-01,2012,JUL,39.26,0.3,0.16
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2012-08-01,2012,AUG,35.25,3.05,0.3
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2012-09-01,2012,SEP,31.42,3.48,0.42
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2012-10-01,2012,OCT,27.35,0.02,0.28
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2012-11-01,2012,NOV,22.04,0.0,0.16
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2012-12-01,2012,DEC,16.7,0.0,0.14
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2013-01-01,2013,JAN,14.63,0.04,0.14
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2013-02-01,2013,FEB,18.62,0.91,0.29
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2013-03-01,2013,MAR,25.68,0.66,0.19
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2013-04-01,2013,APR,31.76,0.17,0.19
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2013-05-01,2013,MAY,37.13,0.23,0.13
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2013-06-01,2013,JUN,38.62,1.26,0.2
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2013-07-01,2013,JUL,38.6,0.97,0.22
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2013-08-01,2013,AUG,34.66,2.62,0.33
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2013-09-01,2013,SEP,34.38,0.38,0.23
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2013-10-01,2013,OCT,31.41,0.04,0.17
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2013-11-01,2013,NOV,22.52,0.0,0.12
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2013-12-01,2013,DEC,16.5,0.0,0.11
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2014-01-01,2014,JAN,14.53,0.0,0.1
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2014-02-01,2014,FEB,18.68,0.01,0.1
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2014-03-01,2014,MAR,26.26,0.05,0.1
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2014-04-01,2014,APR,33.19,0.52,0.15
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2014-05-01,2014,MAY,36.72,0.9,0.2
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2014-06-01,2014,JUN,39.48,0.12,0.12
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2014-07-01,2014,JUL,37.87,1.1,0.19
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2014-08-01,2014,AUG,36.23,0.62,0.24
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2014-09-01,2014,SEP,33.56,1.13,0.25
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2014-10-01,2014,OCT,29.79,0.0,0.11
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2014-11-01,2014,NOV,23.08,0.0,0.1
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2014-12-01,2014,DEC,16.42,0.0,0.1
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2015-01-01,2015,JAN,15.7,0.01,0.1
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2015-02-01,2015,FEB,21.09,0.01,0.1
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2015-03-01,2015,MAR,25.25,0.59,0.22
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2015-04-01,2015,APR,33.43,0.57,0.18
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2015-05-01,2015,MAY,38.29,0.4,0.14
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2015-06-01,2015,JUN,39.08,1.36,0.23
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2015-07-01,2015,JUL,35.56,6.01,0.36
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2015-08-01,2015,AUG,32.57,1.59,0.45
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2015-09-01,2015,SEP,31.16,3.04,0.39
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2015-10-01,2015,OCT,27.84,0.01,0.35
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2015-11-01,2015,NOV,21.55,0.0,0.23
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2015-12-01,2015,DEC,16.1,0.0,0.16
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2016-01-01,2016,JAN,17.05,0.0,0.14
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2016-02-01,2016,FEB,19.89,0.08,0.14
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2016-03-01,2016,MAR,27.74,0.12,0.15
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2016-04-01,2016,APR,33.59,0.02,0.1
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2016-05-01,2016,MAY,38.37,0.22,0.12
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2016-06-01,2016,JUN,39.63,0.93,0.13
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2016-07-01,2016,JUL,38.34,0.6,0.21
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2016-08-01,2016,AUG,34.63,4.21,0.36
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2016-09-01,2016,SEP,32.82,0.04,0.29
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2016-10-01,2016,OCT,30.08,0.12,0.17
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2016-11-01,2016,NOV,22.61,0.0,0.12
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2016-12-01,2016,DEC,19.29,0.0,0.11
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2017-01-01,2017,JAN,15.9,0.17,0.16
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2017-02-01,2017,FEB,20.41,0.0,0.14
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2017-03-01,2017,MAR,27.01,0.25,0.16
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2017-04-01,2017,APR,33.58,0.09,0.11
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2017-05-01,2017,MAY,37.08,1.22,0.22
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2017-06-01,2017,JUN,38.76,1.55,0.21
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2017-07-01,2017,JUL,34.47,5.58,0.42
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2017-08-01,2017,AUG,33.46,1.17,0.39
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2017-09-01,2017,SEP,33.67,0.04,0.28
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2017-10-01,2017,OCT,30.07,0.0,0.13
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2017-11-01,2017,NOV,21.83,0.03,0.12
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2017-12-01,2017,DEC,16.61,0.14,0.17
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2018-01-01,2018,JAN,16.71,0.0,0.14
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2018-02-01,2018,FEB,21.87,0.01,0.11
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2018-03-01,2018,MAR,28.62,0.02,0.1
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2018-04-01,2018,APR,34.65,0.05,0.1
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2018-05-01,2018,MAY,38.37,0.14,0.11
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2018-06-01,2018,JUN,38.3,2.11,0.14
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2018-07-01,2018,JUL,35.76,1.1,0.31
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2018-08-01,2018,AUG,34.94,1.85,0.28
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2018-09-01,2018,SEP,33.56,0.07,0.2
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2018-10-01,2018,OCT,29.73,0.01,0.11
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2018-11-01,2018,NOV,23.14,0.0,0.1
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2018-12-01,2018,DEC,15.86,0.0,0.1
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2019-01-01,2019,JAN,15.55,0.68,0.21
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2019-02-01,2019,FEB,17.69,0.21,0.23
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2019-03-01,2019,MAR,25.44,0.24,0.19
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2019-04-01,2019,APR,34.37,0.08,0.11
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2019-05-01,2019,MAY,36.51,0.84,0.18
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2019-06-01,2019,JUN,39.56,1.9,0.19
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2019-07-01,2019,JUL,38.01,1.28,0.24
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2019-08-01,2019,AUG,35.32,2.17,0.31
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2019-09-01,2019,SEP,34.49,1.64,0.36
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2019-10-01,2019,OCT,28.7,1.01,0.32
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2019-11-01,2019,NOV,21.49,2.05,0.39
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2019-12-01,2019,DEC,14.76,0.04,0.35
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2020-01-01,2020,JAN,13.8,0.4,0.32
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2020-02-01,2020,FEB,19.82,0.0,0.19
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2020-03-01,2020,MAR,24.64,1.04,0.27
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2020-04-01,2020,APR,32.82,0.81,0.22
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2020-05-01,2020,MAY,37.44,0.69,0.16
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2020-06-01,2020,JUN,39.73,0.37,0.18
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2020-07-01,2020,JUL,38.02,1.58,0.28
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2020-08-01,2020,AUG,35.05,6.49,0.38
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2020-09-01,2020,SEP,31.89,0.86,0.47
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2020-10-01,2020,OCT,27.94,0.01,0.32
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2020-11-01,2020,NOV,20.85,0.03,0.2
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2020-12-01,2020,DEC,16.83,0.03,0.18
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2021-01-01,2021,JAN,14.73,0.0,0.15
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2021-02-01,2021,FEB,22.21,0.0,0.12
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2021-03-01,2021,MAR,29.26,0.07,0.11
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2021-04-01,2021,APR,33.66,0.05,0.09
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2021-05-01,2021,MAY,36.86,1.11,0.2
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2021-06-01,2021,JUN,37.07,1.85,0.28
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2021-07-01,2021,JUL,35.34,3.93,0.35
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2021-08-01,2021,AUG,35.24,0.06,0.27
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2021-09-01,2021,SEP,33.77,4.12,0.37
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2021-10-01,2021,OCT,27.71,0.08,0.35
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2021-11-01,2021,NOV,22.1,0.0,0.22
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2021-12-01,2021,DEC,16.69,0.03,0.16
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2022-01-01,2022,JAN,15.07,1.07,0.34
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2022-02-01,2022,FEB,20.35,0.01,0.21
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2022-03-01,2022,MAR,29.21,0.01,0.13
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2022-04-01,2022,APR,35.03,0.0,0.08
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2022-05-01,2022,MAY,38.07,0.08,0.1
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2022-06-01,2022,JUN,37.85,1.01,0.19
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2022-07-01,2022,JUL,32.73,7.11,0.5
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2022-08-01,2022,AUG,30.26,7.88,0.62
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2022-09-01,2022,SEP,30.62,0.16,0.54
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2022-10-01,2022,OCT,27.58,0.0,0.39
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2022-11-01,2022,NOV,23.06,0.0,0.27
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2022-12-01,2022,DEC,18.01,0.0,0.19
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2023-01-01,2023,JAN,14.63,0.02,0.16
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2023-02-01,2023,FEB,22.73,0.0,0.13
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2023-03-01,2023,MAR,27.69,0.26,0.16
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2023-04-01,2023,APR,31.66,2.17,0.2
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2023-05-01,2023,MAY,34.1,2.7,0.31
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2023-06-01,2023,JUN,35.22,2.36,0.36
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2023-07-01,2023,JUL,34.26,4.79,0.46
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2023-08-01,2023,AUG,33.52,0.02,0.36
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2023-09-01,2023,SEP,35.54,0.22,0.21
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2023-10-01,2023,OCT,30.09,1.46,0.25
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2023-11-01,2023,NOV,22.71,0.14,0.27
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2023-12-01,2023,DEC,17.76,0.0,0.2
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2024-01-01,2024,JAN,16.53,0.02,0.15
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2024-02-01,2024,FEB,19.16,0.81,0.24
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2024-03-01,2024,MAR,26.17,0.04,0.17
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2024-04-01,2024,APR,32.64,0.18,0.14
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2024-05-01,2024,MAY,39.25,0.01,0.09
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2024-06-01,2024,JUN,39.36,1.38,0.19
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2024-07-01,2024,JUL,38.22,2.5,0.3
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2024-08-01,2024,AUG,31.39,8.77,0.59
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2024-09-01,2024,SEP,32.57,0.95,0.49
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2024-10-01,2024,OCT,30.58,0.04,0.35
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2024-11-01,2024,NOV,25.13,0.0,0.21
+Jaisalmer_Arid_Desert,Drought-Prone / Arid,26.9157,70.9083,2024-12-01,2024,DEC,15.7,0.0,0.16
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2004-01-01,2004,JAN,9.01,0.25,0.81
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2004-02-01,2004,FEB,10.5,0.29,0.77
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2004-03-01,2004,MAR,15.83,1.13,0.72
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2004-04-01,2004,APR,18.81,18.67,0.87
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2004-05-01,2004,MAY,21.18,7.31,0.89
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2004-06-01,2004,JUN,22.08,11.66,0.92
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2004-07-01,2004,JUL,22.0,26.4,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2004-08-01,2004,AUG,22.65,8.94,0.95
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2004-09-01,2004,SEP,20.79,8.59,0.96
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2004-10-01,2004,OCT,17.83,11.12,0.94
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2004-11-01,2004,NOV,13.26,0.17,0.87
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2004-12-01,2004,DEC,10.67,0.18,0.83
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2005-01-01,2005,JAN,9.25,0.31,0.8
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2005-02-01,2005,FEB,11.98,0.73,0.76
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2005-03-01,2005,MAR,16.16,7.02,0.77
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2005-04-01,2005,APR,18.26,6.57,0.81
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2005-05-01,2005,MAY,19.83,13.7,0.88
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2005-06-01,2005,JUN,22.57,5.53,0.89
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2005-07-01,2005,JUL,22.78,14.22,0.94
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2005-08-01,2005,AUG,22.71,27.21,0.98
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2005-09-01,2005,SEP,21.77,7.03,0.93
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2005-10-01,2005,OCT,18.79,7.45,0.94
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2005-11-01,2005,NOV,13.59,0.05,0.89
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2005-12-01,2005,DEC,10.26,0.03,0.84
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2006-01-01,2006,JAN,8.73,0.0,0.79
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2006-02-01,2006,FEB,12.96,1.43,0.76
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2006-03-01,2006,MAR,14.77,0.49,0.7
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2006-04-01,2006,APR,18.64,8.99,0.79
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2006-05-01,2006,MAY,21.05,13.25,0.83
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2006-06-01,2006,JUN,22.1,16.61,0.93
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2006-07-01,2006,JUL,22.93,11.31,0.95
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2006-08-01,2006,AUG,22.79,8.71,0.94
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2006-09-01,2006,SEP,21.56,6.89,0.92
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2006-10-01,2006,OCT,18.53,3.32,0.9
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2006-11-01,2006,NOV,13.72,0.43,0.84
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2006-12-01,2006,DEC,10.32,0.22,0.8
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2007-01-01,2007,JAN,8.09,0.05,0.77
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2007-02-01,2007,FEB,11.16,2.54,0.77
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2007-03-01,2007,MAR,13.99,0.87,0.71
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2007-04-01,2007,APR,19.07,11.77,0.8
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2007-05-01,2007,MAY,21.36,9.04,0.84
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2007-06-01,2007,JUN,22.16,17.75,0.93
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2007-07-01,2007,JUL,22.49,17.96,0.95
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2007-08-01,2007,AUG,23.0,9.42,0.95
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2007-09-01,2007,SEP,21.08,12.71,0.95
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2007-10-01,2007,OCT,18.55,4.94,0.92
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2007-11-01,2007,NOV,14.56,1.94,0.87
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2007-12-01,2007,DEC,9.65,0.08,0.83
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2008-01-01,2008,JAN,9.02,1.12,0.8
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2008-02-01,2008,FEB,9.39,0.23,0.78
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2008-03-01,2008,MAR,15.22,5.16,0.77
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2008-04-01,2008,APR,18.64,4.88,0.79
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2008-05-01,2008,MAY,21.18,6.8,0.8
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2008-06-01,2008,JUN,22.24,13.88,0.89
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2008-07-01,2008,JUL,22.25,11.83,0.94
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2008-08-01,2008,AUG,22.08,15.3,0.96
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2008-09-01,2008,SEP,21.37,5.01,0.94
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2008-10-01,2008,OCT,18.79,4.94,0.92
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2008-11-01,2008,NOV,13.51,0.17,0.87
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2008-12-01,2008,DEC,12.27,0.11,0.82
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2009-01-01,2009,JAN,9.88,0.0,0.78
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2009-02-01,2009,FEB,11.58,0.34,0.74
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2009-03-01,2009,MAR,14.79,2.01,0.7
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2009-04-01,2009,APR,19.09,6.78,0.74
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2009-05-01,2009,MAY,20.88,10.22,0.8
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2009-06-01,2009,JUN,22.46,9.45,0.86
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2009-07-01,2009,JUL,23.07,16.3,0.92
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2009-08-01,2009,AUG,22.36,15.89,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2009-09-01,2009,SEP,21.6,7.23,0.94
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2009-10-01,2009,OCT,18.38,6.32,0.93
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2009-11-01,2009,NOV,14.47,0.22,0.86
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2009-12-01,2009,DEC,10.92,1.16,0.83
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2010-01-01,2010,JAN,9.39,0.01,0.8
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2010-02-01,2010,FEB,10.69,0.04,0.75
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2010-03-01,2010,MAR,16.39,3.17,0.7
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2010-04-01,2010,APR,20.15,15.3,0.82
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2010-05-01,2010,MAY,20.89,15.41,0.92
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2010-06-01,2010,JUN,21.97,21.76,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2010-07-01,2010,JUL,22.54,12.87,0.96
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2010-08-01,2010,AUG,22.55,11.35,0.96
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2010-09-01,2010,SEP,21.46,14.18,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2010-10-01,2010,OCT,19.34,6.01,0.94
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2010-11-01,2010,NOV,15.64,0.27,0.88
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2010-12-01,2010,DEC,10.14,0.74,0.84
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2011-01-01,2011,JAN,8.08,0.07,0.8
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2011-02-01,2011,FEB,11.19,0.35,0.76
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2011-03-01,2011,MAR,15.31,2.1,0.73
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2011-04-01,2011,APR,18.21,2.19,0.72
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2011-05-01,2011,MAY,21.17,8.66,0.78
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2011-06-01,2011,JUN,22.36,16.63,0.84
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2011-07-01,2011,JUL,22.41,11.62,0.94
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2011-08-01,2011,AUG,21.78,19.92,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2011-09-01,2011,SEP,21.57,11.06,0.96
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2011-10-01,2011,OCT,19.1,0.42,0.89
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2011-11-01,2011,NOV,13.18,0.16,0.83
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2011-12-01,2011,DEC,10.49,0.02,0.79
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2012-01-01,2012,JAN,8.03,0.45,0.77
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2012-02-01,2012,FEB,10.16,0.53,0.72
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2012-03-01,2012,MAR,14.32,1.06,0.68
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2012-04-01,2012,APR,19.14,13.02,0.79
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2012-05-01,2012,MAY,21.33,8.45,0.84
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2012-06-01,2012,JUN,22.35,25.17,0.95
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2012-07-01,2012,JUL,22.77,17.76,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2012-08-01,2012,AUG,22.45,12.98,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2012-09-01,2012,SEP,21.54,7.18,0.96
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2012-10-01,2012,OCT,18.86,4.92,0.93
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2012-11-01,2012,NOV,13.33,0.77,0.87
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2012-12-01,2012,DEC,9.64,1.22,0.82
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2013-01-01,2013,JAN,8.2,0.0,0.79
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2013-02-01,2013,FEB,12.86,0.36,0.74
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2013-03-01,2013,MAR,15.95,0.83,0.68
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2013-04-01,2013,APR,18.98,5.06,0.69
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2013-05-01,2013,MAY,21.44,21.15,0.9
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2013-06-01,2013,JUN,22.82,11.89,0.93
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2013-07-01,2013,JUL,22.86,13.77,0.96
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2013-08-01,2013,AUG,21.94,10.5,0.96
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2013-09-01,2013,SEP,21.58,7.44,0.95
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2013-10-01,2013,OCT,18.43,9.4,0.95
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2013-11-01,2013,NOV,14.72,0.0,0.88
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2013-12-01,2013,DEC,10.87,0.02,0.83
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2014-01-01,2014,JAN,10.4,0.04,0.8
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2014-02-01,2014,FEB,11.12,1.18,0.77
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2014-03-01,2014,MAR,14.91,1.01,0.71
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2014-04-01,2014,APR,19.56,2.26,0.67
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2014-05-01,2014,MAY,21.58,10.88,0.78
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2014-06-01,2014,JUN,23.09,16.87,0.86
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2014-07-01,2014,JUL,22.66,7.97,0.93
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2014-08-01,2014,AUG,22.31,15.07,0.96
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2014-09-01,2014,SEP,21.38,17.7,0.96
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2014-10-01,2014,OCT,18.83,2.05,0.92
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2014-11-01,2014,NOV,14.6,0.0,0.86
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2014-12-01,2014,DEC,11.47,0.0,0.81
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2015-01-01,2015,JAN,10.78,0.38,0.78
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2015-02-01,2015,FEB,12.15,0.94,0.75
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2015-03-01,2015,MAR,15.92,1.04,0.69
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2015-04-01,2015,APR,18.81,11.83,0.81
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2015-05-01,2015,MAY,21.15,14.66,0.88
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2015-06-01,2015,JUN,22.38,17.65,0.96
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2015-07-01,2015,JUL,22.2,14.6,0.96
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2015-08-01,2015,AUG,22.32,17.69,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2015-09-01,2015,SEP,21.77,12.97,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2015-10-01,2015,OCT,19.2,2.54,0.92
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2015-11-01,2015,NOV,15.41,0.2,0.86
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2015-12-01,2015,DEC,10.51,0.56,0.83
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2016-01-01,2016,JAN,9.2,1.45,0.8
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2016-02-01,2016,FEB,12.6,0.54,0.77
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2016-03-01,2016,MAR,16.52,3.31,0.73
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2016-04-01,2016,APR,20.62,23.34,0.89
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2016-05-01,2016,MAY,20.98,19.64,0.95
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2016-06-01,2016,JUN,22.48,18.5,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2016-07-01,2016,JUL,22.07,37.87,0.99
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2016-08-01,2016,AUG,22.81,8.31,0.95
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2016-09-01,2016,SEP,21.68,13.23,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2016-10-01,2016,OCT,19.93,6.41,0.95
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2016-11-01,2016,NOV,15.87,0.96,0.89
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2016-12-01,2016,DEC,12.46,0.16,0.84
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2017-01-01,2017,JAN,10.08,0.01,0.8
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2017-02-01,2017,FEB,12.26,4.5,0.78
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2017-03-01,2017,MAR,14.93,10.11,0.81
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2017-04-01,2017,APR,19.02,24.34,0.95
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2017-05-01,2017,MAY,21.17,13.44,0.96
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2017-06-01,2017,JUN,22.29,34.67,0.98
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2017-07-01,2017,JUL,22.26,24.06,0.98
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2017-08-01,2017,AUG,22.5,30.67,0.98
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2017-09-01,2017,SEP,22.06,17.87,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2017-10-01,2017,OCT,19.48,10.58,0.96
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2017-11-01,2017,NOV,14.83,0.46,0.9
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2017-12-01,2017,DEC,12.64,1.38,0.87
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2018-01-01,2018,JAN,9.58,0.17,0.84
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2018-02-01,2018,FEB,12.11,0.98,0.8
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2018-03-01,2018,MAR,15.43,2.33,0.77
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2018-04-01,2018,APR,18.35,11.49,0.82
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2018-05-01,2018,MAY,20.55,16.41,0.93
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2018-06-01,2018,JUN,22.32,24.53,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2018-07-01,2018,JUL,22.86,21.62,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2018-08-01,2018,AUG,22.57,16.5,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2018-09-01,2018,SEP,21.8,14.06,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2018-10-01,2018,OCT,17.45,2.31,0.9
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2018-11-01,2018,NOV,13.35,0.33,0.85
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2018-12-01,2018,DEC,10.49,0.78,0.82
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2019-01-01,2019,JAN,9.29,0.01,0.78
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2019-02-01,2019,FEB,11.3,1.56,0.75
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2019-03-01,2019,MAR,14.38,1.49,0.72
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2019-04-01,2019,APR,18.92,8.88,0.78
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2019-05-01,2019,MAY,21.03,20.38,0.91
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2019-06-01,2019,JUN,22.6,27.83,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2019-07-01,2019,JUL,22.68,38.97,0.98
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2019-08-01,2019,AUG,23.13,12.15,0.96
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2019-09-01,2019,SEP,21.62,18.43,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2019-10-01,2019,OCT,18.98,12.14,0.95
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2019-11-01,2019,NOV,15.77,0.7,0.91
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2019-12-01,2019,DEC,10.78,0.07,0.86
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2020-01-01,2020,JAN,9.56,0.89,0.84
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2020-02-01,2020,FEB,11.07,0.6,0.8
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2020-03-01,2020,MAR,14.97,0.79,0.76
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2020-04-01,2020,APR,17.84,10.65,0.78
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2020-05-01,2020,MAY,20.26,29.13,0.9
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2020-06-01,2020,JUN,21.94,37.2,0.98
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2020-07-01,2020,JUL,22.33,36.72,0.98
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2020-08-01,2020,AUG,22.65,17.32,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2020-09-01,2020,SEP,22.02,30.03,0.98
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2020-10-01,2020,OCT,21.0,12.0,0.96
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2020-11-01,2020,NOV,14.76,0.23,0.9
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2020-12-01,2020,DEC,10.74,0.0,0.85
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2021-01-01,2021,JAN,10.36,0.1,0.81
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2021-02-01,2021,FEB,11.32,0.09,0.77
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2021-03-01,2021,MAR,15.45,2.5,0.73
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2021-04-01,2021,APR,18.45,5.92,0.76
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2021-05-01,2021,MAY,20.39,14.38,0.85
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2021-06-01,2021,JUN,22.29,23.11,0.94
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2021-07-01,2021,JUL,22.68,18.11,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2021-08-01,2021,AUG,22.19,28.8,0.98
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2021-09-01,2021,SEP,21.9,7.06,0.95
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2021-10-01,2021,OCT,19.95,5.98,0.93
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2021-11-01,2021,NOV,13.1,0.0,0.87
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2021-12-01,2021,DEC,10.98,0.48,0.83
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2022-01-01,2022,JAN,9.57,0.77,0.8
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2022-02-01,2022,FEB,9.24,1.96,0.79
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2022-03-01,2022,MAR,16.08,3.89,0.75
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2022-04-01,2022,APR,19.38,19.34,0.91
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2022-05-01,2022,MAY,20.95,27.26,0.95
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2022-06-01,2022,JUN,21.53,44.2,0.99
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2022-07-01,2022,JUL,22.8,14.03,0.96
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2022-08-01,2022,AUG,22.87,9.73,0.95
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2022-09-01,2022,SEP,21.65,12.93,0.96
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2022-10-01,2022,OCT,19.04,10.48,0.95
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2022-11-01,2022,NOV,13.43,0.02,0.89
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2022-12-01,2022,DEC,11.07,0.19,0.84
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2023-01-01,2023,JAN,9.09,0.0,0.8
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2023-02-01,2023,FEB,11.45,0.33,0.76
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2023-03-01,2023,MAR,15.12,6.0,0.77
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2023-04-01,2023,APR,18.14,5.27,0.79
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2023-05-01,2023,MAY,20.25,7.83,0.81
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2023-06-01,2023,JUN,22.44,35.72,0.92
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2023-07-01,2023,JUL,22.99,22.61,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2023-08-01,2023,AUG,22.94,22.36,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2023-09-01,2023,SEP,22.32,8.79,0.94
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2023-10-01,2023,OCT,18.85,11.02,0.94
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2023-11-01,2023,NOV,14.63,0.96,0.87
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2023-12-01,2023,DEC,11.89,0.71,0.84
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2024-01-01,2024,JAN,8.85,0.06,0.8
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2024-02-01,2024,FEB,10.44,1.24,0.78
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2024-03-01,2024,MAR,14.66,5.11,0.75
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2024-04-01,2024,APR,18.94,5.87,0.79
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2024-05-01,2024,MAY,21.15,23.66,0.87
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2024-06-01,2024,JUN,22.92,43.91,0.98
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2024-07-01,2024,JUL,23.46,24.04,0.97
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2024-08-01,2024,AUG,22.27,24.66,0.98
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2024-09-01,2024,SEP,22.53,7.48,0.93
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2024-10-01,2024,OCT,19.4,8.19,0.94
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2024-11-01,2024,NOV,14.37,0.09,0.88
+Cherrapunji_High_Rainfall,Extreme Rainfall / Subtropical Highland,25.2702,91.7323,2024-12-01,2024,DEC,9.67,0.0,0.83
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2004-01-01,2004,JAN,12.62,0.65,0.39
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2004-02-01,2004,FEB,16.95,0.01,0.35
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2004-03-01,2004,MAR,26.21,0.0,0.2
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2004-04-01,2004,APR,32.91,2.55,0.18
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2004-05-01,2004,MAY,35.14,0.36,0.3
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2004-06-01,2004,JUN,36.96,2.86,0.3
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2004-07-01,2004,JUL,35.26,2.54,0.36
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2004-08-01,2004,AUG,29.55,8.35,0.55
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2004-09-01,2004,SEP,29.64,0.75,0.43
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2004-10-01,2004,OCT,24.8,2.37,0.43
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2004-11-01,2004,NOV,18.92,0.0,0.36
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2004-12-01,2004,DEC,15.04,0.03,0.34
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2005-01-01,2005,JAN,13.73,0.33,0.3
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2005-02-01,2005,FEB,16.94,1.32,0.35
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2005-03-01,2005,MAR,25.05,0.92,0.33
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2005-04-01,2005,APR,30.14,0.24,0.17
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2005-05-01,2005,MAY,36.5,0.2,0.14
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2005-06-01,2005,JUN,39.29,2.17,0.22
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2005-07-01,2005,JUL,31.64,7.12,0.51
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2005-08-01,2005,AUG,32.1,3.71,0.47
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2005-09-01,2005,SEP,28.81,7.57,0.55
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2005-10-01,2005,OCT,23.3,0.01,0.49
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2005-11-01,2005,NOV,18.29,0.03,0.38
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2005-12-01,2005,DEC,12.42,0.02,0.34
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2006-01-01,2006,JAN,13.86,0.06,0.27
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2006-02-01,2006,FEB,22.42,0.0,0.14
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2006-03-01,2006,MAR,23.94,0.88,0.25
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2006-04-01,2006,APR,32.06,0.1,0.14
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2006-05-01,2006,MAY,37.45,1.73,0.24
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2006-06-01,2006,JUN,36.21,3.39,0.32
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2006-07-01,2006,JUL,32.48,8.06,0.49
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2006-08-01,2006,AUG,29.98,3.24,0.54
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2006-09-01,2006,SEP,28.98,3.37,0.52
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2006-10-01,2006,OCT,27.32,0.22,0.36
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2006-11-01,2006,NOV,20.78,0.02,0.31
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2006-12-01,2006,DEC,15.88,0.15,0.23
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2007-01-01,2007,JAN,14.19,0.05,0.17
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2007-02-01,2007,FEB,17.65,2.73,0.33
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2007-03-01,2007,MAR,22.1,1.35,0.38
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2007-04-01,2007,APR,32.28,0.04,0.24
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2007-05-01,2007,MAY,36.11,1.76,0.27
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2007-06-01,2007,JUN,37.76,4.71,0.3
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2007-07-01,2007,JUL,33.15,6.23,0.47
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2007-08-01,2007,AUG,29.29,6.64,0.66
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2007-09-01,2007,SEP,29.76,3.05,0.5
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2007-10-01,2007,OCT,24.2,0.02,0.36
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2007-11-01,2007,NOV,19.08,0.03,0.3
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2007-12-01,2007,DEC,14.7,0.04,0.2
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2008-01-01,2008,JAN,13.93,0.07,0.16
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2008-02-01,2008,FEB,16.07,0.11,0.17
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2008-03-01,2008,MAR,26.7,0.04,0.1
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2008-04-01,2008,APR,30.84,1.01,0.24
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2008-05-01,2008,MAY,34.74,3.64,0.27
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2008-06-01,2008,JUN,33.7,4.09,0.43
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2008-07-01,2008,JUL,30.96,7.06,0.56
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2008-08-01,2008,AUG,28.14,8.33,0.73
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2008-09-01,2008,SEP,26.87,5.64,0.7
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2008-10-01,2008,OCT,24.01,0.12,0.56
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2008-11-01,2008,NOV,18.62,0.09,0.42
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2008-12-01,2008,DEC,15.73,0.0,0.37
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2009-01-01,2009,JAN,14.61,0.13,0.35
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2009-02-01,2009,FEB,18.13,0.19,0.3
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2009-03-01,2009,MAR,25.51,0.22,0.15
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2009-04-01,2009,APR,31.21,0.19,0.16
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2009-05-01,2009,MAY,37.68,1.46,0.18
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2009-06-01,2009,JUN,38.36,1.08,0.23
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2009-07-01,2009,JUL,36.57,5.01,0.36
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2009-08-01,2009,AUG,31.67,6.66,0.53
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2009-09-01,2009,SEP,27.11,5.9,0.66
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2009-10-01,2009,OCT,22.77,1.34,0.51
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2009-11-01,2009,NOV,18.76,0.53,0.41
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2009-12-01,2009,DEC,14.27,0.07,0.37
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2010-01-01,2010,JAN,12.52,0.21,0.35
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2010-02-01,2010,FEB,17.53,0.87,0.35
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2010-03-01,2010,MAR,26.83,0.02,0.21
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2010-04-01,2010,APR,34.45,0.04,0.08
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2010-05-01,2010,MAY,38.75,0.22,0.12
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2010-06-01,2010,JUN,39.79,0.43,0.17
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2010-07-01,2010,JUL,32.68,9.68,0.49
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2010-08-01,2010,AUG,28.82,10.87,0.73
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2010-09-01,2010,SEP,26.44,9.77,0.86
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2010-10-01,2010,OCT,22.99,0.16,0.77
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2010-11-01,2010,NOV,17.74,0.86,0.66
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2010-12-01,2010,DEC,11.0,0.28,0.57
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2011-01-01,2011,JAN,10.04,0.03,0.48
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2011-02-01,2011,FEB,16.02,1.43,0.43
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2011-03-01,2011,MAR,22.23,0.11,0.36
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2011-04-01,2011,APR,29.94,0.34,0.24
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2011-05-01,2011,MAY,37.66,0.98,0.2
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2011-06-01,2011,JUN,36.85,3.95,0.32
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2011-07-01,2011,JUL,31.61,5.31,0.48
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2011-08-01,2011,AUG,28.88,7.38,0.64
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2011-09-01,2011,SEP,26.88,6.91,0.75
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2011-10-01,2011,OCT,23.31,0.05,0.55
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2011-11-01,2011,NOV,19.77,0.0,0.41
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2011-12-01,2011,DEC,13.47,0.03,0.36
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2012-01-01,2012,JAN,11.97,0.71,0.37
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2012-02-01,2012,FEB,15.57,0.05,0.33
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2012-03-01,2012,MAR,23.38,0.13,0.19
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2012-04-01,2012,APR,31.51,0.61,0.19
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2012-05-01,2012,MAY,36.95,0.08,0.12
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2012-06-01,2012,JUN,40.27,0.5,0.16
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2012-07-01,2012,JUL,35.09,5.02,0.37
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2012-08-01,2012,AUG,29.74,11.41,0.59
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2012-09-01,2012,SEP,26.5,2.98,0.73
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2012-10-01,2012,OCT,22.88,0.17,0.5
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2012-11-01,2012,NOV,17.61,0.04,0.39
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2012-12-01,2012,DEC,13.8,0.15,0.35
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2013-01-01,2013,JAN,11.38,1.0,0.35
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2013-02-01,2013,FEB,15.49,2.98,0.43
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2013-03-01,2013,MAR,22.64,0.35,0.36
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2013-04-01,2013,APR,30.96,0.23,0.24
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2013-05-01,2013,MAY,37.56,0.15,0.1
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2013-06-01,2013,JUN,35.98,5.96,0.37
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2013-07-01,2013,JUL,30.67,10.63,0.62
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2013-08-01,2013,AUG,28.19,10.63,0.79
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2013-09-01,2013,SEP,26.66,3.68,0.74
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2013-10-01,2013,OCT,23.15,2.31,0.7
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2013-11-01,2013,NOV,15.77,0.05,0.56
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2013-12-01,2013,DEC,12.86,0.26,0.44
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2014-01-01,2014,JAN,12.2,0.92,0.42
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2014-02-01,2014,FEB,14.44,2.0,0.43
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2014-03-01,2014,MAR,20.94,0.71,0.4
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2014-04-01,2014,APR,28.88,0.36,0.3
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2014-05-01,2014,MAY,35.32,1.31,0.25
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2014-06-01,2014,JUN,39.51,1.32,0.21
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2014-07-01,2014,JUL,35.34,3.88,0.37
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2014-08-01,2014,AUG,32.04,5.5,0.46
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2014-09-01,2014,SEP,29.82,2.3,0.43
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2014-10-01,2014,OCT,26.23,0.26,0.34
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2014-11-01,2014,NOV,20.17,0.0,0.2
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2014-12-01,2014,DEC,13.5,0.79,0.27
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2015-01-01,2015,JAN,12.28,1.07,0.36
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2015-02-01,2015,FEB,17.64,0.19,0.34
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2015-03-01,2015,MAR,21.42,2.81,0.39
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2015-04-01,2015,APR,28.69,1.17,0.35
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2015-05-01,2015,MAY,36.96,0.24,0.19
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2015-06-01,2015,JUN,37.61,3.23,0.25
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2015-07-01,2015,JUL,31.4,7.42,0.55
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2015-08-01,2015,AUG,29.73,6.85,0.57
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2015-09-01,2015,SEP,29.33,1.69,0.43
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2015-10-01,2015,OCT,26.29,0.36,0.35
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2015-11-01,2015,NOV,21.24,0.03,0.29
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2015-12-01,2015,DEC,15.01,0.05,0.19
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2016-01-01,2016,JAN,14.56,0.01,0.13
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2016-02-01,2016,FEB,18.11,0.12,0.14
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2016-03-01,2016,MAR,25.22,0.72,0.24
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2016-04-01,2016,APR,33.35,0.01,0.11
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2016-05-01,2016,MAY,37.26,1.57,0.22
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2016-06-01,2016,JUN,38.6,2.65,0.29
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2016-07-01,2016,JUL,31.72,10.45,0.56
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2016-08-01,2016,AUG,28.83,4.96,0.65
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2016-09-01,2016,SEP,29.05,1.36,0.49
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2016-10-01,2016,OCT,25.83,0.16,0.36
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2016-11-01,2016,NOV,19.3,0.0,0.27
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2016-12-01,2016,DEC,15.66,0.0,0.14
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2017-01-01,2017,JAN,14.13,0.84,0.24
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2017-02-01,2017,FEB,17.9,0.02,0.29
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2017-03-01,2017,MAR,24.46,0.45,0.22
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2017-04-01,2017,APR,33.24,0.27,0.14
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2017-05-01,2017,MAY,38.29,0.58,0.16
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2017-06-01,2017,JUN,36.77,4.68,0.33
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2017-07-01,2017,JUL,31.75,5.13,0.49
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2017-08-01,2017,AUG,31.03,4.63,0.49
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2017-09-01,2017,SEP,28.44,5.27,0.51
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2017-10-01,2017,OCT,24.33,0.0,0.43
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2017-11-01,2017,NOV,18.16,0.0,0.36
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2017-12-01,2017,DEC,14.51,0.15,0.33
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2018-01-01,2018,JAN,12.72,0.1,0.25
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2018-02-01,2018,FEB,19.27,0.12,0.19
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2018-03-01,2018,MAR,26.11,0.05,0.13
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2018-04-01,2018,APR,32.24,0.7,0.19
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2018-05-01,2018,MAY,37.37,0.31,0.15
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2018-06-01,2018,JUN,38.59,1.56,0.23
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2018-07-01,2018,JUL,32.81,12.11,0.51
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2018-08-01,2018,AUG,28.68,6.74,0.75
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2018-09-01,2018,SEP,26.19,5.68,0.78
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2018-10-01,2018,OCT,22.53,0.09,0.62
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2018-11-01,2018,NOV,18.23,0.08,0.45
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2018-12-01,2018,DEC,12.28,0.01,0.39
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2019-01-01,2019,JAN,11.92,1.19,0.38
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2019-02-01,2019,FEB,15.31,1.0,0.4
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2019-03-01,2019,MAR,21.64,0.28,0.35
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2019-04-01,2019,APR,31.75,0.64,0.24
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2019-05-01,2019,MAY,36.19,0.46,0.17
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2019-06-01,2019,JUN,40.3,0.34,0.15
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2019-07-01,2019,JUL,34.98,5.92,0.4
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2019-08-01,2019,AUG,30.4,5.63,0.54
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2019-09-01,2019,SEP,30.3,2.58,0.47
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2019-10-01,2019,OCT,25.77,0.43,0.39
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2019-11-01,2019,NOV,21.44,0.45,0.35
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2019-12-01,2019,DEC,12.27,1.26,0.38
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2020-01-01,2020,JAN,12.48,0.95,0.4
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2020-02-01,2020,FEB,15.69,0.59,0.37
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2020-03-01,2020,MAR,21.66,2.1,0.4
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2020-04-01,2020,APR,29.45,0.62,0.32
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2020-05-01,2020,MAY,35.54,1.68,0.25
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2020-06-01,2020,JUN,37.41,1.28,0.3
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2020-07-01,2020,JUL,34.27,6.86,0.43
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2020-08-01,2020,AUG,30.55,5.35,0.55
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2020-09-01,2020,SEP,30.94,0.48,0.42
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2020-10-01,2020,OCT,26.13,0.0,0.3
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2020-11-01,2020,NOV,19.33,0.18,0.21
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2020-12-01,2020,DEC,15.22,0.06,0.18
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2021-01-01,2021,JAN,12.77,1.26,0.36
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2021-02-01,2021,FEB,18.05,0.13,0.32
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2021-03-01,2021,MAR,26.57,0.07,0.16
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2021-04-01,2021,APR,31.28,0.12,0.12
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2021-05-01,2021,MAY,33.63,3.57,0.29
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2021-06-01,2021,JUN,34.88,3.01,0.39
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2021-07-01,2021,JUL,32.97,10.8,0.52
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2021-08-01,2021,AUG,28.84,4.58,0.7
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2021-09-01,2021,SEP,27.23,6.58,0.74
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2021-10-01,2021,OCT,23.49,3.83,0.66
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2021-11-01,2021,NOV,15.87,0.0,0.58
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2021-12-01,2021,DEC,12.31,0.12,0.47
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2022-01-01,2022,JAN,11.33,2.43,0.52
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2022-02-01,2022,FEB,14.4,0.99,0.49
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2022-03-01,2022,MAR,24.43,0.0,0.37
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2022-04-01,2022,APR,33.06,0.0,0.17
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2022-05-01,2022,MAY,36.88,1.34,0.2
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2022-06-01,2022,JUN,37.58,1.74,0.26
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2022-07-01,2022,JUL,34.08,4.72,0.4
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2022-08-01,2022,AUG,32.22,1.9,0.41
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2022-09-01,2022,SEP,30.5,8.57,0.5
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2022-10-01,2022,OCT,22.5,4.27,0.71
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2022-11-01,2022,NOV,17.37,0.0,0.59
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2022-12-01,2022,DEC,13.24,0.0,0.46
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2023-01-01,2023,JAN,11.65,0.87,0.42
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2023-02-01,2023,FEB,17.97,0.0,0.37
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2023-03-01,2023,MAR,23.72,2.21,0.36
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2023-04-01,2023,APR,28.45,0.62,0.34
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2023-05-01,2023,MAY,31.98,2.23,0.34
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2023-06-01,2023,JUN,35.67,3.08,0.31
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2023-07-01,2023,JUL,31.1,9.56,0.6
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2023-08-01,2023,AUG,29.37,5.31,0.66
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2023-09-01,2023,SEP,28.49,4.68,0.59
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2023-10-01,2023,OCT,24.87,0.29,0.43
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2023-11-01,2023,NOV,19.79,0.25,0.37
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2023-12-01,2023,DEC,15.14,0.05,0.35
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2024-01-01,2024,JAN,11.83,0.08,0.32
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2024-02-01,2024,FEB,16.2,0.76,0.34
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2024-03-01,2024,MAR,23.39,0.62,0.27
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2024-04-01,2024,APR,31.92,0.13,0.15
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2024-05-01,2024,MAY,38.2,0.02,0.1
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2024-06-01,2024,JUN,39.8,2.49,0.2
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2024-07-01,2024,JUL,32.63,7.03,0.5
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2024-08-01,2024,AUG,28.83,6.23,0.66
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2024-09-01,2024,SEP,27.86,9.26,0.75
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2024-10-01,2024,OCT,24.44,0.01,0.62
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2024-11-01,2024,NOV,19.79,0.0,0.44
+Delhi_Semi_Arid_Urban,Semi-Arid / Urban Heat Island,28.6139,77.209,2024-12-01,2024,DEC,13.64,0.52,0.39
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2004-01-01,2004,JAN,28.35,0.91,0.6
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2004-02-01,2004,FEB,30.42,0.17,0.42
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2004-03-01,2004,MAR,32.21,0.7,0.33
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2004-04-01,2004,APR,30.29,3.03,0.54
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2004-05-01,2004,MAY,27.65,28.24,0.93
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2004-06-01,2004,JUN,26.48,14.8,0.96
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2004-07-01,2004,JUL,25.76,10.13,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2004-08-01,2004,AUG,25.96,8.54,0.94
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2004-09-01,2004,SEP,26.39,7.92,0.9
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2004-10-01,2004,OCT,27.37,19.98,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2004-11-01,2004,NOV,27.36,6.63,0.93
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2004-12-01,2004,DEC,26.84,0.04,0.77
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2005-01-01,2005,JAN,28.45,2.78,0.6
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2005-02-01,2005,FEB,29.48,0.02,0.57
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2005-03-01,2005,MAR,31.15,0.88,0.44
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2005-04-01,2005,APR,28.99,9.02,0.76
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2005-05-01,2005,MAY,29.17,5.8,0.72
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2005-06-01,2005,JUN,27.39,20.79,0.92
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2005-07-01,2005,JUL,26.1,15.94,0.96
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2005-08-01,2005,AUG,26.34,6.73,0.93
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2005-09-01,2005,SEP,26.26,12.14,0.94
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2005-10-01,2005,OCT,26.91,15.04,0.92
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2005-11-01,2005,NOV,26.51,9.9,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2005-12-01,2005,DEC,26.68,1.45,0.87
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2006-01-01,2006,JAN,27.99,0.34,0.67
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2006-02-01,2006,FEB,30.03,0.0,0.41
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2006-03-01,2006,MAR,30.1,3.19,0.58
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2006-04-01,2006,APR,30.56,1.7,0.52
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2006-05-01,2006,MAY,28.86,19.08,0.69
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2006-06-01,2006,JUN,27.1,17.94,0.94
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2006-07-01,2006,JUL,26.19,14.45,0.96
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2006-08-01,2006,AUG,26.16,13.68,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2006-09-01,2006,SEP,26.33,16.54,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2006-10-01,2006,OCT,26.91,17.87,0.96
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2006-11-01,2006,NOV,27.25,8.23,0.96
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2006-12-01,2006,DEC,26.82,0.01,0.81
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2007-01-01,2007,JAN,28.09,0.09,0.59
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2007-02-01,2007,FEB,30.24,0.05,0.33
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2007-03-01,2007,MAR,32.14,0.08,0.29
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2007-04-01,2007,APR,30.55,4.64,0.54
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2007-05-01,2007,MAY,28.98,6.89,0.73
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2007-06-01,2007,JUN,27.3,19.77,0.89
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2007-07-01,2007,JUL,26.22,24.26,0.98
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2007-08-01,2007,AUG,26.08,11.04,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2007-09-01,2007,SEP,26.33,19.78,0.97
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2007-10-01,2007,OCT,26.61,12.28,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2007-11-01,2007,NOV,26.91,4.14,0.92
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2007-12-01,2007,DEC,26.94,1.0,0.77
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2008-01-01,2008,JAN,28.0,0.0,0.58
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2008-02-01,2008,FEB,30.37,0.82,0.43
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2008-03-01,2008,MAR,28.57,9.41,0.7
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2008-04-01,2008,APR,28.56,4.74,0.79
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2008-05-01,2008,MAY,28.27,5.21,0.76
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2008-06-01,2008,JUN,27.02,11.87,0.91
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2008-07-01,2008,JUL,25.97,13.26,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2008-08-01,2008,AUG,25.89,9.0,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2008-09-01,2008,SEP,26.74,12.5,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2008-10-01,2008,OCT,27.48,11.22,0.91
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2008-11-01,2008,NOV,27.3,1.51,0.86
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2008-12-01,2008,DEC,27.66,0.72,0.71
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2009-01-01,2009,JAN,28.52,0.37,0.51
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2009-02-01,2009,FEB,30.66,0.0,0.32
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2009-03-01,2009,MAR,31.2,1.64,0.46
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2009-04-01,2009,APR,30.23,4.8,0.61
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2009-05-01,2009,MAY,28.45,11.18,0.76
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2009-06-01,2009,JUN,26.88,17.13,0.94
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2009-07-01,2009,JUL,26.06,20.14,0.97
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2009-08-01,2009,AUG,26.48,5.66,0.93
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2009-09-01,2009,SEP,26.57,10.67,0.93
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2009-10-01,2009,OCT,27.27,4.16,0.89
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2009-11-01,2009,NOV,27.37,8.95,0.89
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2009-12-01,2009,DEC,27.81,0.52,0.77
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2010-01-01,2010,JAN,28.71,0.6,0.61
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2010-02-01,2010,FEB,31.26,0.04,0.35
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2010-03-01,2010,MAR,32.25,1.37,0.33
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2010-04-01,2010,APR,29.94,5.32,0.64
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2010-05-01,2010,MAY,29.22,7.37,0.77
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2010-06-01,2010,JUN,27.39,19.86,0.94
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2010-07-01,2010,JUL,26.15,15.84,0.96
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2010-08-01,2010,AUG,25.87,8.12,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2010-09-01,2010,SEP,26.49,11.33,0.94
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2010-10-01,2010,OCT,26.69,17.15,0.96
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2010-11-01,2010,NOV,26.73,9.39,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2010-12-01,2010,DEC,26.22,2.04,0.9
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2011-01-01,2011,JAN,27.29,0.41,0.73
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2011-02-01,2011,FEB,28.26,4.1,0.63
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2011-03-01,2011,MAR,30.02,1.01,0.6
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2011-04-01,2011,APR,29.66,4.18,0.61
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2011-05-01,2011,MAY,29.18,7.23,0.67
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2011-06-01,2011,JUN,27.13,16.49,0.94
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2011-07-01,2011,JUL,25.86,11.51,0.94
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2011-08-01,2011,AUG,25.93,11.85,0.94
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2011-09-01,2011,SEP,26.51,10.54,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2011-10-01,2011,OCT,27.5,5.28,0.86
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2011-11-01,2011,NOV,27.27,5.46,0.87
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2011-12-01,2011,DEC,27.28,2.67,0.74
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2012-01-01,2012,JAN,28.0,0.05,0.62
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2012-02-01,2012,FEB,29.93,0.72,0.44
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2012-03-01,2012,MAR,31.11,1.26,0.4
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2012-04-01,2012,APR,29.52,8.81,0.65
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2012-05-01,2012,MAY,27.91,4.26,0.83
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2012-06-01,2012,JUN,26.9,10.26,0.87
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2012-07-01,2012,JUL,26.41,7.22,0.92
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2012-08-01,2012,AUG,26.29,10.95,0.91
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2012-09-01,2012,SEP,26.74,5.87,0.92
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2012-10-01,2012,OCT,27.59,6.83,0.86
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2012-11-01,2012,NOV,27.31,4.43,0.87
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2012-12-01,2012,DEC,28.27,0.4,0.68
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2013-01-01,2013,JAN,29.64,0.1,0.49
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2013-02-01,2013,FEB,29.88,2.62,0.52
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2013-03-01,2013,MAR,31.02,1.51,0.52
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2013-04-01,2013,APR,31.64,0.58,0.38
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2013-05-01,2013,MAY,29.12,6.79,0.64
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2013-06-01,2013,JUN,26.62,29.97,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2013-07-01,2013,JUL,25.65,18.71,0.97
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2013-08-01,2013,AUG,25.78,8.97,0.94
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2013-09-01,2013,SEP,26.41,6.7,0.91
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2013-10-01,2013,OCT,26.79,6.87,0.9
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2013-11-01,2013,NOV,27.39,6.67,0.9
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2013-12-01,2013,DEC,26.92,1.54,0.82
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2014-01-01,2014,JAN,28.52,0.09,0.6
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2014-02-01,2014,FEB,30.45,0.7,0.4
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2014-03-01,2014,MAR,31.91,0.52,0.38
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2014-04-01,2014,APR,30.5,3.58,0.54
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2014-05-01,2014,MAY,28.95,8.58,0.79
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2014-06-01,2014,JUN,27.74,10.22,0.88
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2014-07-01,2014,JUL,26.21,15.39,0.93
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2014-08-01,2014,AUG,26.05,21.12,0.97
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2014-09-01,2014,SEP,26.77,7.63,0.94
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2014-10-01,2014,OCT,27.25,10.46,0.94
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2014-11-01,2014,NOV,27.3,4.27,0.92
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2014-12-01,2014,DEC,27.55,0.71,0.78
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2015-01-01,2015,JAN,28.4,0.13,0.6
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2015-02-01,2015,FEB,30.72,0.08,0.34
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2015-03-01,2015,MAR,31.41,1.56,0.45
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2015-04-01,2015,APR,29.93,5.09,0.63
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2015-05-01,2015,MAY,28.91,7.35,0.77
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2015-06-01,2015,JUN,27.56,13.84,0.9
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2015-07-01,2015,JUL,26.75,7.46,0.94
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2015-08-01,2015,AUG,26.67,5.77,0.92
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2015-09-01,2015,SEP,27.41,8.8,0.9
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2015-10-01,2015,OCT,27.86,8.94,0.93
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2015-11-01,2015,NOV,27.47,8.19,0.93
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2015-12-01,2015,DEC,27.57,2.27,0.87
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2016-01-01,2016,JAN,28.19,0.05,0.67
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2016-02-01,2016,FEB,30.28,2.1,0.55
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2016-03-01,2016,MAR,31.82,1.24,0.48
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2016-04-01,2016,APR,31.66,1.87,0.54
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2016-05-01,2016,MAY,29.93,7.9,0.67
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2016-06-01,2016,JUN,27.19,15.93,0.93
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2016-07-01,2016,JUL,26.16,13.91,0.96
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2016-08-01,2016,AUG,26.26,5.9,0.92
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2016-09-01,2016,SEP,26.27,2.02,0.85
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2016-10-01,2016,OCT,27.37,4.64,0.75
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2016-11-01,2016,NOV,27.61,3.68,0.78
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2016-12-01,2016,DEC,28.38,0.9,0.64
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2017-01-01,2017,JAN,29.28,0.7,0.46
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2017-02-01,2017,FEB,30.69,0.04,0.34
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2017-03-01,2017,MAR,30.42,2.98,0.55
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2017-04-01,2017,APR,30.74,1.58,0.53
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2017-05-01,2017,MAY,29.21,10.54,0.72
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2017-06-01,2017,JUN,27.36,15.26,0.93
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2017-07-01,2017,JUL,26.66,9.94,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2017-08-01,2017,AUG,26.29,12.25,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2017-09-01,2017,SEP,26.76,12.86,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2017-10-01,2017,OCT,27.23,7.74,0.93
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2017-11-01,2017,NOV,27.45,5.39,0.91
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2017-12-01,2017,DEC,27.06,1.26,0.81
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2018-01-01,2018,JAN,28.1,0.09,0.61
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2018-02-01,2018,FEB,30.34,0.37,0.41
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2018-03-01,2018,MAR,31.32,1.58,0.44
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2018-04-01,2018,APR,30.18,3.67,0.6
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2018-05-01,2018,MAY,28.44,10.34,0.82
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2018-06-01,2018,JUN,27.05,18.89,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2018-07-01,2018,JUL,26.19,22.81,0.97
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2018-08-01,2018,AUG,25.72,17.65,0.97
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2018-09-01,2018,SEP,26.85,3.32,0.87
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2018-10-01,2018,OCT,27.52,10.62,0.93
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2018-11-01,2018,NOV,27.79,6.44,0.9
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2018-12-01,2018,DEC,27.87,0.87,0.79
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2019-01-01,2019,JAN,27.86,0.0,0.6
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2019-02-01,2019,FEB,31.25,0.45,0.38
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2019-03-01,2019,MAR,32.45,0.49,0.35
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2019-04-01,2019,APR,31.9,3.39,0.47
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2019-05-01,2019,MAY,29.99,2.38,0.6
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2019-06-01,2019,JUN,28.3,10.97,0.83
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2019-07-01,2019,JUL,27.0,13.67,0.92
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2019-08-01,2019,AUG,26.38,22.33,0.96
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2019-09-01,2019,SEP,27.02,14.33,0.97
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2019-10-01,2019,OCT,27.49,18.42,0.96
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2019-11-01,2019,NOV,28.15,5.07,0.94
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2019-12-01,2019,DEC,28.02,1.94,0.84
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2020-01-01,2020,JAN,29.24,0.32,0.65
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2020-02-01,2020,FEB,31.22,0.88,0.44
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2020-03-01,2020,MAR,31.91,1.72,0.48
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2020-04-01,2020,APR,31.8,3.23,0.54
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2020-05-01,2020,MAY,29.5,8.19,0.74
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2020-06-01,2020,JUN,27.5,13.28,0.91
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2020-07-01,2020,JUL,26.49,16.84,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2020-08-01,2020,AUG,26.59,14.17,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2020-09-01,2020,SEP,26.65,16.75,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2020-10-01,2020,OCT,26.87,8.2,0.93
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2020-11-01,2020,NOV,27.93,5.17,0.89
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2020-12-01,2020,DEC,27.57,3.0,0.82
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2021-01-01,2021,JAN,27.71,4.11,0.78
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2021-02-01,2021,FEB,29.39,0.28,0.6
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2021-03-01,2021,MAR,31.41,2.38,0.49
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2021-04-01,2021,APR,29.83,4.01,0.64
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2021-05-01,2021,MAY,28.65,18.71,0.86
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2021-06-01,2021,JUN,27.53,11.03,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2021-07-01,2021,JUL,26.52,14.15,0.96
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2021-08-01,2021,AUG,26.39,12.4,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2021-09-01,2021,SEP,26.79,10.03,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2021-10-01,2021,OCT,27.12,17.67,0.97
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2021-11-01,2021,NOV,26.94,14.29,0.97
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2021-12-01,2021,DEC,27.16,1.46,0.9
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2022-01-01,2022,JAN,28.35,0.58,0.71
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2022-02-01,2022,FEB,30.22,0.81,0.52
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2022-03-01,2022,MAR,31.23,2.53,0.5
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2022-04-01,2022,APR,29.33,9.55,0.8
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2022-05-01,2022,MAY,28.12,14.22,0.9
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2022-06-01,2022,JUN,27.23,10.71,0.94
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2022-07-01,2022,JUL,26.09,14.43,0.96
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2022-08-01,2022,AUG,25.93,16.73,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2022-09-01,2022,SEP,26.51,6.18,0.94
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2022-10-01,2022,OCT,26.96,6.92,0.89
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2022-11-01,2022,NOV,27.21,7.94,0.9
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2022-12-01,2022,DEC,27.3,4.44,0.88
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2023-01-01,2023,JAN,27.51,0.55,0.69
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2023-02-01,2023,FEB,30.0,0.22,0.49
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2023-03-01,2023,MAR,31.46,1.31,0.42
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2023-04-01,2023,APR,31.69,3.29,0.47
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2023-05-01,2023,MAY,29.69,3.57,0.67
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2023-06-01,2023,JUN,28.57,9.31,0.78
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2023-07-01,2023,JUL,26.78,13.73,0.93
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2023-08-01,2023,AUG,27.41,2.96,0.85
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2023-09-01,2023,SEP,27.14,15.75,0.91
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2023-10-01,2023,OCT,27.94,11.84,0.94
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2023-11-01,2023,NOV,28.08,9.02,0.94
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2023-12-01,2023,DEC,27.94,3.95,0.9
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2024-01-01,2024,JAN,28.24,1.79,0.78
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2024-02-01,2024,FEB,30.67,0.05,0.54
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2024-03-01,2024,MAR,33.12,0.77,0.36
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2024-04-01,2024,APR,32.58,2.26,0.53
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2024-05-01,2024,MAY,30.13,18.22,0.72
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2024-06-01,2024,JUN,27.71,11.99,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2024-07-01,2024,JUL,26.94,18.44,0.96
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2024-08-01,2024,AUG,26.84,9.95,0.95
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2024-09-01,2024,SEP,27.52,5.38,0.92
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2024-10-01,2024,OCT,27.68,8.44,0.91
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2024-11-01,2024,NOV,28.03,6.23,0.91
+Kochi_Coastal_Tropical,Tropical Monsoon / Coastal,9.9312,76.2673,2024-12-01,2024,DEC,27.73,4.68,0.87

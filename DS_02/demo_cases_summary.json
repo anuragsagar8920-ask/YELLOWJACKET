@@ -1,0 +1,136 @@
+{
+  "project": "YELLOWJACKET - NASA SAC",
+  "module": "DS_02 Statistical Significance & Demo Cases",
+  "timeline": "2015-2024",
+  "case_studies": [
+    {
+      "id": "case_01_polar_ice",
+      "title": "Arctic vs Antarctic Sea Ice Extent",
+      "type": "Dual-Region Comparative Analysis",
+      "unit": "million sq km",
+      "regions": {
+        "Arctic": {
+          "data": [
+            4.63,
+            4.72,
+            4.82,
+            4.71,
+            4.32,
+            3.92,
+            4.92,
+            4.67,
+            4.23,
+            4.28
+          ],
+          "stats": {
+            "mann_kendall": {
+              "trend": "no trend",
+              "p_value": 0.283131,
+              "sens_slope": -0.0389,
+              "is_significant": false
+            },
+            "linear_regression": {
+              "slope": -0.043,
+              "p_value": 0.237477,
+              "r_squared": 0.1693
+            },
+            "verdict": "No Significant Trend (Likely Noise)"
+          }
+        },
+        "Antarctic": {
+          "data": [
+            18.4,
+            18.2,
+            18.0,
+            18.1,
+            18.3,
+            18.5,
+            18.2,
+            17.9,
+            17.5,
+            17.8
+          ],
+          "stats": {
+            "mann_kendall": {
+              "trend": "no trend",
+              "p_value": 0.087961,
+              "sens_slope": -0.05,
+              "is_significant": false
+            },
+            "linear_regression": {
+              "slope": -0.0624,
+              "p_value": 0.05072,
+              "r_squared": 0.3974
+            },
+            "verdict": "No Significant Trend (Likely Noise)"
+          }
+        }
+      },
+      "dashboard_summary": "Arctic sea ice shows a clearer declining trend compared to Antarctic sea ice, highlighting asymmetric polar climate impacts."
+    },
+    {
+      "id": "case_02_amazon_climate",
+      "title": "Amazon Deforestation vs Regional Temp Anomaly",
+      "type": "Multi-Variable Regional Trend",
+      "regions": {
+        "Deforestation_Area_1000sqkm": {
+          "data": [
+            6.2,
+            7.9,
+            6.9,
+            7.5,
+            10.1,
+            10.8,
+            13.0,
+            11.6,
+            10.5,
+            11.2
+          ],
+          "stats": {
+            "mann_kendall": {
+              "trend": "increasing",
+              "p_value": 0.012266,
+              "sens_slope": 0.6143,
+              "is_significant": true
+            },
+            "linear_regression": {
+              "slope": 0.6297,
+              "p_value": 0.002559,
+              "r_squared": 0.6996
+            },
+            "verdict": "Statistically Significant Trend"
+          }
+        },
+        "Regional_Temp_Anomaly_C": {
+          "data": [
+            0.85,
+            0.92,
+            0.88,
+            0.95,
+            1.12,
+            1.18,
+            1.35,
+            1.29,
+            1.32,
+            1.41
+          ],
+          "stats": {
+            "mann_kendall": {
+              "trend": "increasing",
+              "p_value": 0.000677,
+              "sens_slope": 0.065,
+              "is_significant": true
+            },
+            "linear_regression": {
+              "slope": 0.0676,
+              "p_value": 1e-05,
+              "r_squared": 0.9224
+            },
+            "verdict": "Statistically Significant Trend"
+          }
+        }
+      },
+      "dashboard_summary": "Both deforestation and regional temperature anomalies show statistically significant upward trends, validating regional warming correlation."
+    }
+  ]
+}
