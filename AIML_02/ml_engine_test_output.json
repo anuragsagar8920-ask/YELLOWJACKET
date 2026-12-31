@@ -1,0 +1,1509 @@
+{
+  "variable": "ocean_temperature",
+  "forecast_years": 5,
+  "total_anomalies_detected": 9,
+  "historical_data": [
+    {
+      "date": "2010-01-01",
+      "value": 24.7826,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2010-02-01",
+      "value": 25.7097,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2010-03-01",
+      "value": 25.8384,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2010-04-01",
+      "value": 25.5461,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2010-05-01",
+      "value": 24.9764,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2010-06-01",
+      "value": 24.0926,
+      "anomaly_flag": -1,
+      "is_anomaly": true
+    },
+    {
+      "date": "2010-07-01",
+      "value": 22.8528,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2010-08-01",
+      "value": 22.195,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2010-09-01",
+      "value": 21.9055,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2010-10-01",
+      "value": 22.1152,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2010-11-01",
+      "value": 22.756,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2010-12-01",
+      "value": 23.8283,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2011-01-01",
+      "value": 24.9429,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2011-02-01",
+      "value": 25.6872,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2011-03-01",
+      "value": 25.8511,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2011-04-01",
+      "value": 25.3992,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2011-05-01",
+      "value": 24.9213,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2011-06-01",
+      "value": 24.0051,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2011-07-01",
+      "value": 22.8564,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2011-08-01",
+      "value": 22.1466,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2011-09-01",
+      "value": 21.8515,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2011-10-01",
+      "value": 22.0404,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2011-11-01",
+      "value": 22.8022,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2011-12-01",
+      "value": 23.8608,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2012-01-01",
+      "value": 24.881,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2012-02-01",
+      "value": 25.6078,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2012-03-01",
+      "value": 25.8065,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2012-04-01",
+      "value": 25.5693,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2012-05-01",
+      "value": 24.887,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2012-06-01",
+      "value": 23.8309,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2012-07-01",
+      "value": 22.9895,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2012-08-01",
+      "value": 22.1602,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2012-09-01",
+      "value": 21.7667,
+      "anomaly_flag": -1,
+      "is_anomaly": true
+    },
+    {
+      "date": "2012-10-01",
+      "value": 22.1137,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2012-11-01",
+      "value": 22.7757,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2012-12-01",
+      "value": 24.0194,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2013-01-01",
+      "value": 24.9067,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2013-02-01",
+      "value": 25.5055,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2013-03-01",
+      "value": 26.0388,
+      "anomaly_flag": -1,
+      "is_anomaly": true
+    },
+    {
+      "date": "2013-04-01",
+      "value": 25.6473,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2013-05-01",
+      "value": 24.6688,
+      "anomaly_flag": -1,
+      "is_anomaly": true
+    },
+    {
+      "date": "2013-06-01",
+      "value": 23.8829,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2013-07-01",
+      "value": 22.8647,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2013-08-01",
+      "value": 22.2504,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2013-09-01",
+      "value": 21.8538,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2013-10-01",
+      "value": 22.1715,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2013-11-01",
+      "value": 22.882,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2013-12-01",
+      "value": 23.8474,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2014-01-01",
+      "value": 24.7686,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2014-02-01",
+      "value": 25.6283,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2014-03-01",
+      "value": 25.8052,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2014-04-01",
+      "value": 25.6843,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2014-05-01",
+      "value": 24.8108,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2014-06-01",
+      "value": 23.9451,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2014-07-01",
+      "value": 22.7215,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2014-08-01",
+      "value": 22.0287,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2014-09-01",
+      "value": 21.9493,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2014-10-01",
+      "value": 22.1533,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2014-11-01",
+      "value": 22.9163,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2014-12-01",
+      "value": 23.8708,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2015-01-01",
+      "value": 24.9381,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2015-02-01",
+      "value": 25.6287,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2015-03-01",
+      "value": 25.7583,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2015-04-01",
+      "value": 25.6043,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2015-05-01",
+      "value": 24.9616,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2015-06-01",
+      "value": 23.9011,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2015-07-01",
+      "value": 22.9258,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2015-08-01",
+      "value": 22.0525,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2015-09-01",
+      "value": 22.0149,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2015-10-01",
+      "value": 22.3166,
+      "anomaly_flag": -1,
+      "is_anomaly": true
+    },
+    {
+      "date": "2015-11-01",
+      "value": 22.9043,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2015-12-01",
+      "value": 23.9573,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2016-01-01",
+      "value": 24.8558,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2016-02-01",
+      "value": 25.6535,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2016-03-01",
+      "value": 26.0032,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2016-04-01",
+      "value": 25.5053,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2016-05-01",
+      "value": 24.8423,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2016-06-01",
+      "value": 23.7543,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2016-07-01",
+      "value": 22.8715,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2016-08-01",
+      "value": 22.1544,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2016-09-01",
+      "value": 21.9098,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2016-10-01",
+      "value": 22.1255,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2016-11-01",
+      "value": 22.8262,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2016-12-01",
+      "value": 24.0004,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2017-01-01",
+      "value": 24.804,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2017-02-01",
+      "value": 25.6025,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2017-03-01",
+      "value": 25.9511,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2017-04-01",
+      "value": 25.5918,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2017-05-01",
+      "value": 24.9434,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2017-06-01",
+      "value": 23.7875,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2017-07-01",
+      "value": 23.0262,
+      "anomaly_flag": -1,
+      "is_anomaly": true
+    },
+    {
+      "date": "2017-08-01",
+      "value": 22.0122,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2017-09-01",
+      "value": 21.9279,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2017-10-01",
+      "value": 22.1025,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2017-11-01",
+      "value": 22.8257,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2017-12-01",
+      "value": 23.8265,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2018-01-01",
+      "value": 25.0341,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2018-02-01",
+      "value": 25.5915,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2018-03-01",
+      "value": 25.8589,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2018-04-01",
+      "value": 25.7237,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2018-05-01",
+      "value": 24.8345,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2018-06-01",
+      "value": 23.8188,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2018-07-01",
+      "value": 22.8897,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2018-08-01",
+      "value": 22.073,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2018-09-01",
+      "value": 21.8538,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2018-10-01",
+      "value": 22.3043,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2018-11-01",
+      "value": 22.9344,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2018-12-01",
+      "value": 23.9312,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2019-01-01",
+      "value": 25.0663,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2019-02-01",
+      "value": 25.6374,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2019-03-01",
+      "value": 25.795,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2019-04-01",
+      "value": 25.366,
+      "anomaly_flag": -1,
+      "is_anomaly": true
+    },
+    {
+      "date": "2019-05-01",
+      "value": 24.8597,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2019-06-01",
+      "value": 23.8239,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2019-07-01",
+      "value": 22.9785,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2019-08-01",
+      "value": 22.1807,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2019-09-01",
+      "value": 21.9911,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2019-10-01",
+      "value": 22.1776,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2019-11-01",
+      "value": 22.7248,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2019-12-01",
+      "value": 23.8498,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2020-01-01",
+      "value": 24.9257,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2020-02-01",
+      "value": 25.5019,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2020-03-01",
+      "value": 25.964,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2020-04-01",
+      "value": 25.4991,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2020-05-01",
+      "value": 24.8938,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2020-06-01",
+      "value": 23.8469,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2020-07-01",
+      "value": 22.8354,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2020-08-01",
+      "value": 22.1706,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2020-09-01",
+      "value": 21.8154,
+      "anomaly_flag": -1,
+      "is_anomaly": true
+    },
+    {
+      "date": "2020-10-01",
+      "value": 22.1106,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2020-11-01",
+      "value": 22.9211,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2020-12-01",
+      "value": 24.0042,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2021-01-01",
+      "value": 24.9371,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2021-02-01",
+      "value": 25.7267,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2021-03-01",
+      "value": 25.8564,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2021-04-01",
+      "value": 25.4664,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2021-05-01",
+      "value": 24.8818,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2021-06-01",
+      "value": 23.9319,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2021-07-01",
+      "value": 22.8463,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2021-08-01",
+      "value": 22.1576,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2021-09-01",
+      "value": 21.9367,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2021-10-01",
+      "value": 22.0335,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2021-11-01",
+      "value": 22.8688,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2021-12-01",
+      "value": 23.8074,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2022-01-01",
+      "value": 24.745,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2022-02-01",
+      "value": 25.6019,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2022-03-01",
+      "value": 25.9827,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2022-04-01",
+      "value": 25.5222,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2022-05-01",
+      "value": 25.0138,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2022-06-01",
+      "value": 23.8526,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2022-07-01",
+      "value": 22.8042,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2022-08-01",
+      "value": 22.0665,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2022-09-01",
+      "value": 21.8991,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2022-10-01",
+      "value": 22.157,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2022-11-01",
+      "value": 22.8831,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2022-12-01",
+      "value": 23.9904,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2023-01-01",
+      "value": 24.8438,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2023-02-01",
+      "value": 25.462,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2023-03-01",
+      "value": 25.9142,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2023-04-01",
+      "value": 25.5658,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2023-05-01",
+      "value": 24.7392,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2023-06-01",
+      "value": 23.8383,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2023-07-01",
+      "value": 22.9671,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2023-08-01",
+      "value": 22.2291,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2023-09-01",
+      "value": 21.9572,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2023-10-01",
+      "value": 22.1565,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2023-11-01",
+      "value": 22.9801,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2023-12-01",
+      "value": 23.971,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2024-01-01",
+      "value": 24.8233,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2024-02-01",
+      "value": 25.6306,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2024-03-01",
+      "value": 25.8461,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2024-04-01",
+      "value": 25.4298,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2024-05-01",
+      "value": 24.8237,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2024-06-01",
+      "value": 23.8063,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2024-07-01",
+      "value": 22.7371,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2024-08-01",
+      "value": 22.0265,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2024-09-01",
+      "value": 21.7794,
+      "anomaly_flag": -1,
+      "is_anomaly": true
+    },
+    {
+      "date": "2024-10-01",
+      "value": 22.1546,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2024-11-01",
+      "value": 22.8241,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    },
+    {
+      "date": "2024-12-01",
+      "value": 23.9177,
+      "anomaly_flag": 1,
+      "is_anomaly": false
+    }
+  ],
+  "forecast_data": [
+    {
+      "date": "2025-01-01",
+      "predicted_value": 24.8616,
+      "lower_bound": 24.7675,
+      "upper_bound": 24.9616,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2025-02-01",
+      "predicted_value": 25.5909,
+      "lower_bound": 25.492,
+      "upper_bound": 25.6926,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2025-03-01",
+      "predicted_value": 25.853,
+      "lower_bound": 25.755,
+      "upper_bound": 25.9592,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2025-04-01",
+      "predicted_value": 25.509,
+      "lower_bound": 25.4045,
+      "upper_bound": 25.6208,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2025-05-01",
+      "predicted_value": 24.8344,
+      "lower_bound": 24.7354,
+      "upper_bound": 24.9385,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2025-06-01",
+      "predicted_value": 23.8391,
+      "lower_bound": 23.7468,
+      "upper_bound": 23.9416,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2025-07-01",
+      "predicted_value": 22.8399,
+      "lower_bound": 22.7341,
+      "upper_bound": 22.9433,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2025-08-01",
+      "predicted_value": 22.0933,
+      "lower_bound": 21.9829,
+      "upper_bound": 22.1959,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2025-09-01",
+      "predicted_value": 21.8602,
+      "lower_bound": 21.7545,
+      "upper_bound": 21.963,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2025-10-01",
+      "predicted_value": 22.1179,
+      "lower_bound": 22.0081,
+      "upper_bound": 22.2219,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2025-11-01",
+      "predicted_value": 22.8239,
+      "lower_bound": 22.7304,
+      "upper_bound": 22.9283,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2025-12-01",
+      "predicted_value": 23.8835,
+      "lower_bound": 23.7799,
+      "upper_bound": 23.9915,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2026-01-01",
+      "predicted_value": 24.849,
+      "lower_bound": 24.7526,
+      "upper_bound": 24.9551,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2026-02-01",
+      "predicted_value": 25.5767,
+      "lower_bound": 25.4768,
+      "upper_bound": 25.6774,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2026-03-01",
+      "predicted_value": 25.8472,
+      "lower_bound": 25.7454,
+      "upper_bound": 25.9485,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2026-04-01",
+      "predicted_value": 25.5039,
+      "lower_bound": 25.3985,
+      "upper_bound": 25.6081,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2026-05-01",
+      "predicted_value": 24.8353,
+      "lower_bound": 24.7308,
+      "upper_bound": 24.943,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2026-06-01",
+      "predicted_value": 23.8381,
+      "lower_bound": 23.7378,
+      "upper_bound": 23.9356,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2026-07-01",
+      "predicted_value": 22.8415,
+      "lower_bound": 22.7427,
+      "upper_bound": 22.948,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2026-08-01",
+      "predicted_value": 22.0877,
+      "lower_bound": 21.9928,
+      "upper_bound": 22.1944,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2026-09-01",
+      "predicted_value": 21.8539,
+      "lower_bound": 21.7506,
+      "upper_bound": 21.9545,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2026-10-01",
+      "predicted_value": 22.1045,
+      "lower_bound": 21.9968,
+      "upper_bound": 22.2083,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2026-11-01",
+      "predicted_value": 22.8102,
+      "lower_bound": 22.7082,
+      "upper_bound": 22.9047,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2026-12-01",
+      "predicted_value": 23.8649,
+      "lower_bound": 23.7627,
+      "upper_bound": 23.9649,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2027-01-01",
+      "predicted_value": 24.8364,
+      "lower_bound": 24.7294,
+      "upper_bound": 24.9382,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2027-02-01",
+      "predicted_value": 25.5625,
+      "lower_bound": 25.4573,
+      "upper_bound": 25.6652,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2027-03-01",
+      "predicted_value": 25.8414,
+      "lower_bound": 25.7434,
+      "upper_bound": 25.9448,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2027-04-01",
+      "predicted_value": 25.4987,
+      "lower_bound": 25.3914,
+      "upper_bound": 25.6056,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2027-05-01",
+      "predicted_value": 24.8362,
+      "lower_bound": 24.7351,
+      "upper_bound": 24.9363,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2027-06-01",
+      "predicted_value": 23.8372,
+      "lower_bound": 23.7345,
+      "upper_bound": 23.939,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2027-07-01",
+      "predicted_value": 22.8432,
+      "lower_bound": 22.7399,
+      "upper_bound": 22.9456,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2027-08-01",
+      "predicted_value": 22.0822,
+      "lower_bound": 21.9823,
+      "upper_bound": 22.1846,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2027-09-01",
+      "predicted_value": 21.8477,
+      "lower_bound": 21.7471,
+      "upper_bound": 21.9554,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2027-10-01",
+      "predicted_value": 22.091,
+      "lower_bound": 21.9863,
+      "upper_bound": 22.1909,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2027-11-01",
+      "predicted_value": 22.7966,
+      "lower_bound": 22.6967,
+      "upper_bound": 22.9043,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2027-12-01",
+      "predicted_value": 23.8462,
+      "lower_bound": 23.741,
+      "upper_bound": 23.9628,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2028-01-01",
+      "predicted_value": 24.8238,
+      "lower_bound": 24.7198,
+      "upper_bound": 24.9238,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2028-02-01",
+      "predicted_value": 25.5482,
+      "lower_bound": 25.4411,
+      "upper_bound": 25.6505,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2028-03-01",
+      "predicted_value": 25.8275,
+      "lower_bound": 25.7267,
+      "upper_bound": 25.9282,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2028-04-01",
+      "predicted_value": 25.4828,
+      "lower_bound": 25.3766,
+      "upper_bound": 25.5824,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2028-05-01",
+      "predicted_value": 24.8023,
+      "lower_bound": 24.696,
+      "upper_bound": 24.9015,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2028-06-01",
+      "predicted_value": 23.8088,
+      "lower_bound": 23.7023,
+      "upper_bound": 23.9149,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2028-07-01",
+      "predicted_value": 22.8071,
+      "lower_bound": 22.7047,
+      "upper_bound": 22.9011,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2028-08-01",
+      "predicted_value": 22.0677,
+      "lower_bound": 21.9673,
+      "upper_bound": 22.1644,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2028-09-01",
+      "predicted_value": 21.8353,
+      "lower_bound": 21.7245,
+      "upper_bound": 21.938,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2028-10-01",
+      "predicted_value": 22.1002,
+      "lower_bound": 21.9889,
+      "upper_bound": 22.2002,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2028-11-01",
+      "predicted_value": 22.8064,
+      "lower_bound": 22.6954,
+      "upper_bound": 22.9084,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2028-12-01",
+      "predicted_value": 23.8709,
+      "lower_bound": 23.7702,
+      "upper_bound": 23.9712,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2029-01-01",
+      "predicted_value": 24.8304,
+      "lower_bound": 24.7283,
+      "upper_bound": 24.9329,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2029-02-01",
+      "predicted_value": 25.5597,
+      "lower_bound": 25.448,
+      "upper_bound": 25.661,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2029-03-01",
+      "predicted_value": 25.8218,
+      "lower_bound": 25.7132,
+      "upper_bound": 25.9296,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2029-04-01",
+      "predicted_value": 25.4778,
+      "lower_bound": 25.3675,
+      "upper_bound": 25.5798,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2029-05-01",
+      "predicted_value": 24.8032,
+      "lower_bound": 24.7038,
+      "upper_bound": 24.9157,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2029-06-01",
+      "predicted_value": 23.8079,
+      "lower_bound": 23.6959,
+      "upper_bound": 23.915,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2029-07-01",
+      "predicted_value": 22.8087,
+      "lower_bound": 22.6949,
+      "upper_bound": 22.9123,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2029-08-01",
+      "predicted_value": 22.0621,
+      "lower_bound": 21.9572,
+      "upper_bound": 22.1615,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2029-09-01",
+      "predicted_value": 21.829,
+      "lower_bound": 21.7265,
+      "upper_bound": 21.9275,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2029-10-01",
+      "predicted_value": 22.0867,
+      "lower_bound": 21.979,
+      "upper_bound": 22.1943,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2029-11-01",
+      "predicted_value": 22.7927,
+      "lower_bound": 22.6877,
+      "upper_bound": 22.896,
+      "model_used": "prophet"
+    },
+    {
+      "date": "2029-12-01",
+      "predicted_value": 23.8523,
+      "lower_bound": 23.7453,
+      "upper_bound": 23.9498,
+      "model_used": "prophet"
+    }
+  ]
+}

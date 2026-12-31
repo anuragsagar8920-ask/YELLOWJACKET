@@ -1,0 +1,14 @@
+{
+  "sla_target_ms": 1000.0,
+  "iterations": 20,
+  "recommend_variables": {
+    "avg_ms": 0.008,
+    "max_ms": 0.02,
+    "under_1_second": true
+  },
+  "correlation_engine": {
+    "avg_ms": 7.451,
+    "max_ms": 10.281,
+    "under_1_second": true
+  }
+}

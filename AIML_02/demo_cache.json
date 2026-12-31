@@ -1,0 +1,231 @@
+{
+  "generated_at": "2026-12-29T12:57:23Z",
+  "total_cases": 5,
+  "cases": {
+    "rainforest_veg_loss": {
+      "title": "Amazon Rainforest Vegetation Loss",
+      "input": {
+        "environment": "Rainforest",
+        "goal": "Vegetation Loss",
+        "variables_compared": [
+          "ocean_temperature",
+          "vegetation_index"
+        ]
+      },
+      "recommendations": {
+        "status": "matched",
+        "confidence": "high",
+        "query": {
+          "environment": "Rainforest",
+          "goal": "Vegetation Loss"
+        },
+        "matched_environment": "rainforest",
+        "matched_goal": "vegetation loss",
+        "variables": [
+          {
+            "name": "MODIS NDVI",
+            "dataset_code": "MOD13Q1",
+            "unit": "Index (-1 to 1)",
+            "definition": "Tracks how green and healthy vegetation is from space using reflected red and near-infrared light."
+          },
+          {
+            "name": "MERRA-2 Precipitation",
+            "dataset_code": "M2TMNXFLX",
+            "unit": "kg/m²/s",
+            "definition": "Measures total monthly rainfall and snowfall to check if drought is driving forest loss."
+          }
+        ]
+      },
+      "correlation": {
+        "status": "success",
+        "method": "pearson",
+        "variable_1": "ocean_temperature",
+        "variable_2": "vegetation_index",
+        "correlation_score": 0.8721,
+        "strength": "strong",
+        "direction": "positive",
+        "summary": "Strong positive correlation (0.8721) between ocean_temperature and vegetation_index."
+      }
+    },
+    "ocean_warming": {
+      "title": "Ocean Warming & Coastal Health",
+      "input": {
+        "environment": "Ocean",
+        "goal": "Temperature Rise",
+        "variables_compared": [
+          "ocean_temperature",
+          "vegetation_index"
+        ]
+      },
+      "recommendations": {
+        "status": "matched",
+        "confidence": "high",
+        "query": {
+          "environment": "Ocean",
+          "goal": "Temperature Rise"
+        },
+        "matched_environment": "ocean",
+        "matched_goal": "temperature rise",
+        "variables": [
+          {
+            "name": "MODIS Sea Surface Temperature (SST)",
+            "dataset_code": "MODIS_AQUA_SST",
+            "unit": "°C",
+            "definition": "Measures the top layer temperature of the ocean to detect marine heatwaves and warming trends."
+          },
+          {
+            "name": "Chlorophyll-a Concentration",
+            "dataset_code": "MODIS_AQUA_CHL",
+            "unit": "mg/m³",
+            "definition": "Shows phytoplankton levels in ocean water, which reflect marine ecosystem health."
+          }
+        ]
+      },
+      "correlation": {
+        "status": "success",
+        "method": "spearman",
+        "variable_1": "ocean_temperature",
+        "variable_2": "vegetation_index",
+        "correlation_score": 0.8855,
+        "strength": "strong",
+        "direction": "positive",
+        "summary": "Strong positive correlation (0.8855) between ocean_temperature and vegetation_index."
+      }
+    },
+    "urban_heat_island": {
+      "title": "Urban Heat Island Effect",
+      "input": {
+        "environment": "Urban",
+        "goal": "Heat Island",
+        "variables_compared": [
+          "ocean_temperature",
+          "vegetation_index"
+        ]
+      },
+      "recommendations": {
+        "status": "matched",
+        "confidence": "high",
+        "query": {
+          "environment": "Urban",
+          "goal": "Heat Island"
+        },
+        "matched_environment": "urban",
+        "matched_goal": "heat island",
+        "variables": [
+          {
+            "name": "MODIS Land Surface Temperature (LST)",
+            "dataset_code": "MOD11A2",
+            "unit": "°C / K",
+            "definition": "Captures how hot the ground, roads, and rooftops get during day and night."
+          },
+          {
+            "name": "OMI Aerosol Optical Depth (AOD)",
+            "dataset_code": "OMAERUV",
+            "unit": "Unitless Index",
+            "definition": "Measures dust, smoke, and pollution particles in the air that trap heat in cities."
+          }
+        ]
+      },
+      "correlation": {
+        "status": "success",
+        "method": "pearson",
+        "variable_1": "ocean_temperature",
+        "variable_2": "vegetation_index",
+        "correlation_score": 0.8721,
+        "strength": "strong",
+        "direction": "positive",
+        "summary": "Strong positive correlation (0.8721) between ocean_temperature and vegetation_index."
+      }
+    },
+    "farmland_drought": {
+      "title": "Agricultural Drought Monitoring",
+      "input": {
+        "environment": "Farmland",
+        "goal": "Drought",
+        "variables_compared": [
+          "ocean_temperature",
+          "vegetation_index"
+        ]
+      },
+      "recommendations": {
+        "status": "matched",
+        "confidence": "high",
+        "query": {
+          "environment": "Farmland",
+          "goal": "Drought"
+        },
+        "matched_environment": "farmland",
+        "matched_goal": "drought",
+        "variables": [
+          {
+            "name": "SMAP Soil Moisture",
+            "dataset_code": "SPL3SMP",
+            "unit": "cm³/cm³",
+            "definition": "Measures the amount of water present in the top 5 cm of soil to spot early drought."
+          },
+          {
+            "name": "GPM Precipitation",
+            "dataset_code": "GPM_3IMERG",
+            "unit": "mm/hr",
+            "definition": "Provides global rain and snow measurements every 30 minutes from satellite radar."
+          }
+        ]
+      },
+      "correlation": {
+        "status": "success",
+        "method": "pearson",
+        "variable_1": "ocean_temperature",
+        "variable_2": "vegetation_index",
+        "correlation_score": 0.8721,
+        "strength": "strong",
+        "direction": "positive",
+        "summary": "Strong positive correlation (0.8721) between ocean_temperature and vegetation_index."
+      }
+    },
+    "glacier_ice_melt": {
+      "title": "Glacier & Polar Ice Melt",
+      "input": {
+        "environment": "Glacier",
+        "goal": "Ice Melt",
+        "variables_compared": [
+          "ocean_temperature",
+          "vegetation_index"
+        ]
+      },
+      "recommendations": {
+        "status": "matched",
+        "confidence": "high",
+        "query": {
+          "environment": "Glacier",
+          "goal": "Ice Melt"
+        },
+        "matched_environment": "glacier",
+        "matched_goal": "ice melt",
+        "variables": [
+          {
+            "name": "MODIS Snow Cover",
+            "dataset_code": "MOD10A1",
+            "unit": "% Area",
+            "definition": "Estimates the fraction of land covered by snow and ice to track seasonal melting."
+          },
+          {
+            "name": "GRACE Terrestrial Water Storage",
+            "dataset_code": "GRACE_FO",
+            "unit": "cm water equiv.",
+            "definition": "Tracks large-scale ice sheet and groundwater mass changes using Earth's gravity field."
+          }
+        ]
+      },
+      "correlation": {
+        "status": "success",
+        "method": "spearman",
+        "variable_1": "ocean_temperature",
+        "variable_2": "vegetation_index",
+        "correlation_score": 0.8855,
+        "strength": "strong",
+        "direction": "positive",
+        "summary": "Strong positive correlation (0.8855) between ocean_temperature and vegetation_index."
+      }
+    }
+  }
+}
